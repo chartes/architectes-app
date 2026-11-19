@@ -11,6 +11,18 @@ replacing the original website [elec.enc.sorbonne.fr/architectes](http://elec.en
 
 The API is read-only (no admin interface) and serves the data of a SQLite database.
 
+## Data and linkage scripts are not in this repository
+
+`data/` and `apply_civil_status.py` are deliberately left out: they hold the source tables of the
+directory (`data/tables/`), the manual validations of the linkage to the INSEE and Wikidata
+reference sets (`data/validations/`), and the script that applies the civil-status findings of the
+Archives nationales to those files. They stay on the editor's workstation.
+
+Several commands described below therefore need them before they can run: `db-create` and
+`db-recreate` read `data/tables/`, `import-validations` reads `data/validations/`, and the test
+suite runs against a database built from them (`db/architectes.local.sqlite`, itself ignored).
+Ask the editorial team for the current copy of these files.
+
 ## Install
 
 - Ensure you are running Python 3.12, for example with pyenv:
@@ -113,22 +125,23 @@ python manage.py --help
 
 Usage: manage.py [OPTIONS] COMMAND [ARGS]...
 
+  Command line for the FastAPI/SQLAlchemy database.
+
 Options:
   --config [local|dev|staging|prod|test]
-                                  Configuration à utiliser (fichier
-                                  <config>.env), lue par manage.py  [default:
-                                  dev]
+                                  Configuration to use (<config>.env file),
+                                  read by manage.py  [default: dev]
   --help                          Show this message and exit.
 
 Commands:
-  db-create           Crée les tables et importe les données TSV.
+  db-create           Creates the tables and imports the TSV data.
   db-recreate         Drop and recreate the local database.
-  db-show             Affiche les premières lignes d'une table.
-  es-create-index     Crée l'index Elasticsearch avec ses analyseurs et...
-  es-index            Reconstruit l'index plein texte à partir de la base.
-  es-search           Lance une recherche depuis la ligne de commande...
-  es-status           Affiche l'état de la recherche : instance, index,...
-  import-validations  Importe les validations manuelles...
+  db-show             Shows the first rows of a table.
+  es-create-index     Creates the Elasticsearch index with its analysers...
+  es-index            Rebuilds the full-text index from the database.
+  es-search           Runs a search from the command line (a quick check...
+  es-status           Shows the search status: instance, index, number of...
+  import-validations  Imports the manual validations (data/validations)...
 ```
 
 - `db-create` creates the tables and imports the files of `data/tables/` (`|` separated).

@@ -56,7 +56,7 @@ def make_cli():
                   help="Configuration to use (<config>.env file), read by manage.py")
     @click.pass_context
     def cli(ctx, config):
-        """CLI pour la base FastAPI/SQLAlchemy."""
+        """Command line for the FastAPI/SQLAlchemy database."""
         ctx.ensure_object(dict)
         ctx.obj['CONFIG'] = config
         ctx.obj['APP'] = create_app(config)
@@ -319,7 +319,7 @@ def make_cli():
     @click.option("--dry-run", is_flag=True, help="Affiche le bilan sans modifier la base")
     @click.pass_context
     def import_validations_cmd(ctx, validations_dir, insee_file, with_proposals, with_web, dry_run):
-        """Importe les validations manuelles (data/validations) dans la base."""
+        """Imports the manual validations (data/validations) into the database."""
         import shutil
         import tempfile
 
