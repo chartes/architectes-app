@@ -1,0 +1,17 @@
+venv3.12/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# bases locales : elles se reconstruisent depuis les données source
+db/*.sqlite
+*.bak
+
+# Données et scripts de liage : ils restent sur le poste de travail.
+# data/ porte les tables source (person, building, place…) et les fichiers de validation
+# du rattachement aux référentiels (INSEE, Wikidata) ; apply_civil_status.py applique les
+# apports d'état civil des Archives nationales à ces mêmes fichiers.
+data/
+apply_civil_status.py

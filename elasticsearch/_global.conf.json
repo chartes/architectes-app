@@ -1,0 +1,60 @@
+{
+  "index": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "max_ngram_diff": 10
+  },
+  "analysis": {
+    "filter": {
+      "french_elision": {
+        "type": "elision",
+        "articles_case": true,
+        "articles": [
+          "l", "m", "t", "qu", "n", "s", "j", "d", "c",
+          "jusqu", "quoiqu", "lorsqu", "puisqu"
+        ]
+      },
+      "french_light_stem": {
+        "type": "stemmer",
+        "language": "light_french"
+      },
+      "prefix_ngram": {
+        "type": "edge_ngram",
+        "min_gram": 2,
+        "max_gram": 15
+      }
+    },
+    "normalizer": {
+      "sortable": {
+        "type": "custom",
+        "filter": ["lowercase", "asciifolding"]
+      }
+    },
+    "tokenizer": {
+      "infix_ngram": {
+        "type": "ngram",
+        "min_gram": 3,
+        "max_gram": 10,
+        "token_chars": ["letter", "digit"]
+      }
+    },
+    "analyzer": {
+      "folding": {
+        "tokenizer": "standard",
+        "filter": ["french_elision", "icu_folding"]
+      },
+      "folding_stemmed": {
+        "tokenizer": "standard",
+        "filter": ["french_elision", "icu_folding", "french_light_stem"]
+      },
+      "infix_index": {
+        "tokenizer": "infix_ngram",
+        "filter": ["icu_folding"]
+      },
+      "prefix_index": {
+        "tokenizer": "standard",
+        "filter": ["french_elision", "icu_folding", "prefix_ngram"]
+      }
+    }
+  }
+}

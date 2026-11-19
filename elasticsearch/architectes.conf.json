@@ -1,0 +1,74 @@
+{
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "entity_type": { "type": "keyword" },
+      "initial": { "type": "keyword" },
+      "entity_id": { "type": "integer" },
+      "legacy_id": { "type": "integer" },
+
+      "title": {
+        "type": "text",
+        "analyzer": "folding",
+        "fields": {
+          "raw": { "type": "keyword" },
+          "sort": { "type": "keyword", "normalizer": "sortable" },
+          "prefix": {
+            "type": "text",
+            "analyzer": "prefix_index",
+            "search_analyzer": "folding"
+          },
+          "infix": {
+            "type": "text",
+            "analyzer": "infix_index",
+            "search_analyzer": "folding"
+          }
+        }
+      },
+
+      "biography": {
+        "type": "text",
+        "analyzer": "folding",
+        "term_vector": "with_positions_offsets",
+        "fields": {
+          "stem": { "type": "text", "analyzer": "folding_stemmed" }
+        }
+      },
+      "bibliography": {
+        "type": "text",
+        "analyzer": "folding",
+        "term_vector": "with_positions_offsets",
+        "fields": {
+          "stem": { "type": "text", "analyzer": "folding_stemmed" }
+        }
+      },
+
+      "town": {
+        "type": "text",
+        "analyzer": "folding",
+        "fields": { "raw": { "type": "keyword" } }
+      },
+      "building_type": {
+        "type": "text",
+        "analyzer": "folding",
+        "fields": { "raw": { "type": "keyword" } }
+      },
+      "placename": {
+        "type": "text",
+        "analyzer": "folding",
+        "term_vector": "with_positions_offsets"
+      },
+
+      "architects": {
+        "type": "text",
+        "analyzer": "folding",
+        "term_vector": "with_positions_offsets"
+      },
+      "architect_ids": { "type": "integer" },
+
+      "label": { "type": "keyword", "index": false },
+      "total_buildings": { "type": "integer" },
+      "total_architects": { "type": "integer" }
+    }
+  }
+}
