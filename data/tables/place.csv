@@ -1,0 +1,2751 @@
+id|commune|type|batiment
+1|Bordeaux||
+2|Angoulême|Église|Saint-Jacques de l'Houmeau
+3|Charente||
+4|Angoulême|Lycée|
+5|Paris||
+6|Chatou||
+7|Paris||École des Beaux-Arts
+8|Rouen||École des Beaux-Arts
+9|Toulouse||École des Beaux-Arts
+10|Nîmes||École des Beaux-Arts
+11|Besançon||École des Beaux-Arts
+12|Lyon||École des Beaux-Arts
+13|Valenciennes||École des Beaux-Arts
+14|Alger||École des Beaux-Arts
+15|Rennes||École des Beaux-Arts
+16|Paris|Cathédrale|Notre-Dame
+17|Sud-ouest||
+18|Angoulême||
+19|Périgueux||
+20|Cahors||
+21|Montpellier||
+22|Montpellier|Église|Saint-Denis
+23|Montpellier|Prison|
+24|Montpellier|Séminaire|
+25|Montpellier|Préfecture|Hôtel de la préfecture
+26|Montpellier|Prison|
+27|Béziers|Prison|
+28|Saint-Pons|Prison|
+29|Montpellier|Palais de justice|Tribunal
+30|Montpellier|Musée|Conservatoire anatomique de la faculté de médecine
+31|Aurillac||
+32|Saint-Flour||
+33|Cantal||
+34|Aurillac|Église|Saint-Géraud
+35|Italie||
+36|Paris|École supérieure|Polytechnique
+37|Paris|Théâtre|Théâtre des Variétés
+38|Paris|Place|Bastille
+39|Saint-Denis|Église abbatiale|Abbatiale
+40|Rouen|Flèche|
+41|Paris|Place|Victoires
+42|Besançon|Cathédrale|
+43|Rouen|Cathédrale|
+44|Rouen||
+45|Sées|Cathédrale|
+46|Sées||
+47|Paris|Archives|Archives nationales
+48|Paris|Musée|Arts et métiers
+49|Sicile||
+50|Grèce||
+51|Paris|Musée|Muséum d'histoire naturelle
+52|Paris|Bibliothèque|Bibliothèque Impériale
+53|Ajaccio||
+54|Ajaccio|Chapelle|Grand séminaire
+55|Rome|Monument aux morts|
+56|Athènes|Temple|Temple de Thésée
+57|Rodez||
+58|Aveyron||
+59|Gramond|École primaire|
+60|Montpellier|Temple protestant|
+61|Besse (La)|Église|
+62|Saint-Amand de Varès|Église|
+63|Montpellier|Cathédrale|
+64|Montpellier|Séminaire|Petit séminaire
+65|Ganges (Hérault)|Église|
+66|Olonzac (Hérault)|Église|
+67|Sète|Monastère|Monastère des Dames dominicaines
+68|Caylar|Église|
+69|Sérignan|Église|
+70|Maureilhan|Église|
+71|Villeveyrac (Hérault)|Temple|
+72|Béziers||
+73|Maguelonne|Cathédrale|
+74|Vignogoul|Église abbatiale|Abbatiale
+75|Saint-Gilles (Gard)|Église|
+76|Valmagne|Église|
+77|Saint-Guilhem-du-désert|Église|
+78|Altimurium (Murviel, Hérault)|Église|
+79|Bagnères-de-Bigorre||
+80|Bordeaux|Pont|
+81|Hautes-Pyrénées||
+82|Cauterets|Thermes|Etablissement thermal
+83|Capvern|Thermes|Etablissement thermal
+84|Sauveur|Thermes|Etablissement thermal
+85|Tarbes|École normale|
+86|Bagnères|Prison|
+87|Lourdes|Prison|
+88|Barèges||
+89|Luchon|Thermes|Etablissement thermal
+90|Tarbes||
+91|Tours||
+92|Paris|Bibliothèque|Bibliothèque royale
+93|Auvergne||
+94|Clermont-Ferrand|Cathédrale|
+95|Puy (Le)|Cathédrale|
+96|Saint-Flour|Cathédrale|
+97|Reims|Cathédrale|
+98|Reims||
+99|Châlons-sur-Marne|Cathédrale|
+100|Châlons-sur-Marne||
+101|Eurville|Église|
+102|Fayl-Billot (Haute-Marne)|Église|
+103|Montargis||
+104|Villelongis|Château|
+105|Villebon|Château|
+106|Sully-sur-Loire (Loiret)|Château|
+107|Lésigny (Seine-et-Marne)|Église|
+108|Condé-sur-Iton (Eure)|Château|
+109|Paris|Immeuble|(Rue Ampère)
+110|Paris|Immeuble|(Rue Flachat)
+111|Paris|Immeuble|(Rue de Penthièvre)
+112|Neuilly-Saint-James|Maison|
+113|Val-de-la-Haye|Maison|
+114|Montauban||
+115|Montauban|Cathédrale|
+116|Aire-sur-l'Adour||
+117|Autun||
+118|Albi||
+119|Grenade-sur-Garonne||
+120|Lavaur|Marché|Halle au blé
+121|Lavaur|Marché|
+122|Lavaur|Abattoirs|
+123|Lavaur|Hospice|Asile
+124|Algans-Castel|Église|
+125|Pratviel|Église|
+126|Saint-Paul|Église|
+127|Pibres|Église|
+128|Paulin|Église|
+129|Saint-Perdouls|Église|
+130|Grave (La)|Église|
+131|Rivière|Église|
+132|Luzan|Église|
+133|Garrigues|Église|
+134|Saint-Joseph|Église|
+135|Luq-Toulza|Église|
+136|Viviers-les-Lavaur|Presbytère|
+137|Villeneuve|Presbytère|
+138|Paulin|Presbytère|
+139|Saint-Paul|École primaire|
+140|Roquevidal|Presbytère|
+141|Cadoul|Presbytère|
+142|Viviers|Presbytère|
+143|Bessières|Presbytère|
+144|Saint-Paul|Hôtel de ville|Mairie
+145|Saint-Paul|Tribunal|Justice de paix
+146|Saint-Paul|École primaire|
+147|Valence|Pensionnat|
+148|Toulouse|Pensionnat|
+149|Albi|Pensionnat|
+150|Goderville||
+151|Neufchâtel-en-Bray|Église|
+152|Mont-aux-Malades|Église|
+153|Rouen|Église|Saint-Nicaise
+154|Charleval (Eure)|Église|
+155|Beauvais||
+156|Oise||
+157|Beauvais|Usine|Manufacture nationale
+158|Paris|Lycée|Janson de Sailly
+159|Paris|Lycée|Racine
+160|Quimper|Lycée|
+161|Soissons|Cathédrale|
+162|Loctudy|Église|
+163|Varen (Tarn-et-Garonne)|Église|
+164|Cannes||
+165|Bourges||
+166|Valence||
+167|Digne||
+168|Paris|Hôtel de ville|Mairie
+169|Limoges||
+170|Digne|Cathédrale|
+171|Valence|Cathédrale|
+172|Limoges|Cathédrale|
+173|Bourges|Hôtel|Jacques-Coeur
+174|Paris|Palais de justice|Tribunal de commerce
+175|Paris|Lycée|Saint-Louis
+176|Paris|Hôtel de ville|Mairie VIe arrondissement
+177|Paris|Banque|Crédit Foncier
+178|Paris|Tribune du public|Hippodrome de Longchamp
+179|Paris|Hôtel|Hôtel du prince de Montmorency-Luxembourg
+180|Paris|Hôtel|Hôtel du marquis de Ganay
+181|Luçon (Vendée)||
+182|Doubs||
+183|Jura||
+184|Haute-Savoie||
+185|Rhône||
+186|Paris|Église|Sainte-Clotilde
+187|Paris|Tour|Saint-Germain l'Auxerrois
+189|Paris|Temple|(Rue d'Astorg)
+190|Paris|Église|Saint-Ambroise
+191|Paris|Église|Saint-Joseph
+192|Argenteuil|Église|
+193|Paris|Tour|Saint-Jacques
+194|Aix-en-Provence||
+195|Oran|Cathédrale|
+196|Algérie||
+197|Timgad||
+198|Bruxelles|Café|Brasserie Riche
+199|Charleroi|Palais de justice|Tribunal
+200|Bucarest|Palais de justice|Tribunal
+201|Paris|Évêché|Palais épiscopal
+202|Paris|Séminaire|Grand séminaire
+203|Paris|Marché|Halle
+204|Cambrai||
+205|Cambrai|Théâtre|
+206|Cambrai|Hôpital|Saint-Julien
+207|Lille|Hôtel|Baudon
+208|Paris|Hôpital|Hôtel-Dieu
+209|Château-Guillaume (Indre)|Château|
+210|Paris||(Rue Damrémont)
+211|Langres|Séminaire|Grand séminaire
+212|Tulle||
+213|Meymac (Corrèze)||
+214|Corrèze||
+215|Argentat|Église|
+216|Seilhac|Église|
+217|Egletons|Église|
+218|Favars|Église|
+219|Bars|Église|
+220|Tulle|Préfecture|
+221|Ussel|Sous-préfecture|
+222|Tulle|École primaire|
+223|Soulages|Château|Montaignac
+224|Nancy|Cathédrale|
+225|Eure-et-Loir||
+226|Chartres|Cathédrale|
+227|Aix-en-Provence|Archevêché|Palais épiscopal
+229|Normandie||
+230|Rouen|Église|
+231|Amiens|Cathédrale|
+232|Amiens||
+233|Coutances|Cathédrale|
+234|Coutances||
+235|Rouen|Basilique|Notre-Dame du Bon-Secours
+236|Bouquelon|Chapelle funéraire|
+237|Pont-Audemer||
+238|Bouquelon|Château|Château du Plessis
+239|Saint-Aubin-Jouxte-Boullin||
+240|Petits-Vents|Église|
+241|Anglequeville|Église|
+242|Anfreville|Église|
+243|Bar-sur-Aube|Église|
+244|Bertheville|Église|
+245|Beuzeval|Église|
+246|Brionne|Église|
+247|Bourdainville|Église|
+248|Blanzy|Église|
+249|Bernay|Église|
+250|Croix Saint-Leuffroy (La)|Église|
+251|Clères|Église|
+252|Cormeilles|Église|
+253|Elbeuf|Église|Immaculée-Conception
+254|Caudebec-les-Elbeuf|Église|
+255|Goderville|Église|
+256|Limpiville|Église|
+257|Oissel|Église|
+258|Rouen|Séminaire|
+259|Strasbourg||
+260|Viviers||
+261|Mende||
+262|Clermont-Ferrand||
+263|Paris|Musée|Musée de sculpture comparée
+264|Brive|Église|
+265|Beaulieu|Église|
+266|Uzerche (Corrèze)|Église|
+267|Aubazine (Corrèze)|Église|
+268|Preuilly (Indre-et-Loire)|Église|
+269|Blois|Église|Saint-Laumer
+270|Saint-Aignan (Loir-et-Cher)|Église|
+271|Selles-sur-Cher (Loir-et-Cher)|Église|
+272|Montrichard (Cher-et-Loir)|Église|
+273|Montreuil (Cher-et-Loir)|Église|
+274|Saint-Amand de Boixe (Charente)|Église|
+275|Noyon|Cathédrale|Notre-Dame
+276|Troyes|Église|Saint-Nicolas
+277|Troyes||
+278|Troyes|Église|Saint-Urbain
+279|Troyes|Cathédrale|
+280|Morienval|Église|
+281|Saint-Leu d'Esserent|Église|
+282|Saint-Leu d'Esserent||
+283|Bourg-Saint-Andéol (Ardèche)||
+284|Saint-Montan (Ardèche)|Église|
+285|Vallon-Pont-d'Arc|Hôtel de ville|Mairie
+286|Champagne|Église|
+287|Viviers|Chapelle|Saint-Clair
+288|Bourg-Saint-Andéol|Église|Saint-Polycarpe
+289|Privas|Église|
+290|Saint-André de Cruzière|Église|
+291|Pont-Saint-Esprit (Gard)|Hôtel|
+292|Aiguebelle||
+293|Bourg-Saint-Andéol|Hôtel|Nicolay
+294|Valbonne|Monastère|Chartreuse
+295|Bourg-Saint-Andéol|Hôtel|Doyse
+296|Saint-Joseph aux Vans|Couvent|
+297|Privas|Église|Sacré-Coeur
+298|Theil|Église|
+299|Saint-Just|École primaire|
+300|Vallon-Pont-Arc|École primaire|
+302|Bourbonne-les-Bains|Thermes|Etablissement thermal
+303|Puy (Le)||
+304|Alger||
+305|Annecy|Cathédrale|
+306|Annecy||
+307|Blois||
+308|Vire||
+309|Flers|Église|Saint-Jean-Baptiste
+310|Domfront|Donjon|
+311|Coulay-l'Abbaye|Église|
+312|Autheuil|Église|
+313|Athis|Temple protestant|
+314|Tinchebray|Maison d'école|
+315|Etampes||
+316|Etampes|Église|Notre-Dame
+317|Beaufort-en-Vallée||
+318|Angers||
+319|Angers|Cathédrale|
+320|Angers|Séminaire|Grand séminaire
+321|Angers|Évêché|Palais épiscopal
+322|Angers|Tour|Saint-Aubin
+323|Saint-Martin du Bris|Église|
+324|Baracé|Église|
+325|Cossé|Église|
+326|Rochefort|Église|
+327|Angers|Église|Saint-Joseph
+328|Beaufort-en-Vallée|Église|
+329|Mouliherne|Église|
+330|Linières-Bouton|Église|
+331|Angers|Palais de justice|Tribunal
+332|Haute-Loire||
+333|Paris|Conservatoire|Musique
+334|Rome|Académie|Académie de France
+335|Rome||
+336|Paris|Hôtel|(Rue de Siam)
+337|Paris|Maison|Erard (rue du Mail)
+338|Vizille|Château|
+339|Perpignan||
+340|Quimper||
+341|Quimper|Cathédrale|
+342|Lyon||
+343|Beauvais|Cathédrale|
+344|Pantin|Hôtel de ville|Mairie
+345|Agen||
+346|Caen||
+347|Coutances|Poste|Bureau de postes et télégraphe
+348|Coutances|Immeuble de rapport|(rue Saint-Nicolas)
+349|Micorps|Presbytère|
+350|Canville|Maison d'école|
+351|Coutainville|Immeuble de rapport|
+352|Guéhébert|Église|
+353|Besançon||
+354|Manche||
+355|Saint-Waast-la-Hougue||
+356|Dijon||
+357|Dijon|Cathédrale|Notre-Dame
+358|Dijon|Église|Saint-Pierre
+359|Dijon|Séminaire|
+360|Dijon|Palais|Ducs de Bourgogne
+361|Paris|Poste|Hôtel des postes (Rue du Louvre)
+362|Saint-Nazaire|Théâtre|
+363|Limoges|Marché|Halle
+364|Saint-Julien du Sault|Église|
+365|Gisors|Château|
+366|Gisors|Église|
+367|Etretat|Église|
+368|Roybon (Isère)||
+369|Grenoble||
+370|Grenoble|Cathédrale|
+371|Grenoble|Lycée|
+372|Salette (La)|Basilique|
+373|Salette (La)|Couvent|Notre-Dame
+374|Grenoble|Église|Saint-Bruno
+375|Voiron|Église|Saint-Bruno
+376|Isère||
+377|Vercors||
+378|Metz||
+379|Metz|Cathédrale|
+380|Metz|Lycée|
+381|Verdun||
+382|Verdun|Hôtel de ville|Mairie
+383|Verdun|École primaire|
+384|Nantes||
+385|Nantes|Cathédrale|Saint-Pierre
+386|Nantes|Séminaire|
+387|Nantes|Couvent|"""Retraite"" de Nazareth"
+388|Nantes|Église|Saint-Nicolas
+389|Nantes|Église|Saint-Jacques
+390|Charolles||
+391|Mâcon||
+392|Saône-et-Loire||
+393|Chambéry||
+394|Chambéry|Banque|
+395|Chambéry|Cathédrale|
+396|Montauban|Lycée|
+397|Paris|Lycée|Buffon
+398|Paris|Lycée|Molière
+399|Paris|Lycée|Louis-le-Grand
+400|Paris|Lycée|Fénelon
+401|Fontenay-aux-Roses|École normale|
+402|Chambéry|Château|Château des ducs
+403|Albertville|Prison|
+404|Aix-les-Bains|Thermes|Etablissement thermal
+405|Aix-les-Bains|Église|
+406|Chambéry|École supérieure|Ecole préparatoire à l'enseignement supérieur des sciences et lettres
+407|Chambéry|Hospice|
+408|Tarentaise||
+409|Maurienne||
+410|Bayonne||
+411|Bayonne|Cathédrale|
+412|Lorient||
+413|Fontainebleau|Collège|
+414|Fontainebleau||
+415|Paris|École primaire|(Rue du Puéblo)
+416|Paris|Temple protestant|(Rue Julien-Lacroix)
+417|Paris|Place|Place de l'Institut
+418|Nemours||
+419|Pamiers||
+420|Vannes||
+421|Vannes|Séminaire|
+422|Seine||
+423|Jouy-en-Josas||
+424|Paris|Hôtel de ville|Mairie IIIe arrondissement
+425|Soissons||
+426|Forges (Vienne)||
+427|Bayeux||
+428|Bayeux|Cathédrale|
+429|Masles|Église|
+430|Cheux|Église|
+431|Ryes|Église|
+432|Etréham|Église|
+433|Louvières|Église|
+434|Formigny|Église|
+435|Englesville-le-Percée|Église|
+436|Sully|Église|
+437|Castillon|Église|
+438|Ecrammeville|Église|
+439|Mussy|Église|
+440|Planquery|Église|
+441|Asnelles|Église|
+442|Huppain|Église|
+443|Balleroy|École primaire|
+444|Trévières|École primaire|
+445|Asnelles|Hôtel de voyageurs|Belle-Plage
+446|Asnelles|Maison|Chalet
+447|Asnelles|Château|
+448|Arras||
+449|Basse-Normandie||
+450|Ille-et-Vilaine||
+451|Rennes||
+452|Brest|Canal|Nantes
+453|Brest||
+454|Brest|Église|
+455|Finistère||
+456|Landerneau|Prison|
+457|Berteaucourt|Groupe scolaire|
+458|Thennes|Groupe scolaire|
+459|Salouel|Groupe scolaire|
+460|Guerbigny|Groupe scolaire|
+461|Amiens|Banque|Caisse d'épargne
+462|Amiens|Château|
+463|Amiens|Maison|
+464|Saint-Valéry|Maison|
+465|Paris-Plage|Maison|
+466|Boulogne-sur-Mer|Maison|
+467|Cayeux|Maison|
+468|Eu|Château|
+469|Eu|Magasin de commerce|
+470|Pierrepont-sur-Avre|Hôtel de voyageurs|
+471|Pierrepont-sur-Avre|Usine|
+472|Ailly-sur-Avre|Usine|
+473|Saint-Valéry-sur-Avre|Maison|
+474|Ham|Hôtel de voyageurs|
+475|Ham|Magasin de commerce|
+476|Somme||
+477|Nord||
+478|Pas-de-Calais||
+479|Picardie||
+480|Belgique||
+481|Paris|Couvent|Saint-Vincent-de-Paul
+482|Paris|Église|Saint-Eustache
+483|Paris|Église|Saint-Eugène
+484|Paris|Église|Saint-Ferdinand des Ternes
+485|Paris|Église|Notre-Dame d'Auteuil
+486|Valence|Hôtel de ville|Mairie
+487|Paris|Monument sépulcral|Tombeau du curé de Passy
+488|Versailles||
+489|Pontoise|Église|Saint-Maclou
+490|Magny|Église|
+491|Chars|Église|
+492|Grosley|Église|
+493|Deuil|Église|
+494|Villepreux|Église|
+495|Taverny|Église|
+496|Saint-Nom|Église|
+497|Sainte-Claire|Monastère|
+498|Grand-Champ|Chapelle|
+499|Val-Plaisance|Église|
+500|Tonkin||
+501|Munich||
+502|Saint-Germer|Église|
+503|Vignory|Église|
+504|Toul|Cathédrale|
+505|Laon|Cathédrale|
+506|Mouzon|Église|
+507|Montier-en-Der|Église|
+508|Avioth|Église|
+509|Chaumont|Église|Saint-Jean-Baptiste
+510|Neuviller|Église|
+511|Thann|Église|
+512|Guebwiller|Église|
+513|Murbach|Église|
+514|Faverney|Église|Sainte-Bénigne
+515|Luz-Saint-Sauveur|Église|Saint-André
+516|Morlaas|Église|Sainte-Foy
+517|Nancy|Église|Cordeliers
+518|Niederhaslach|Église|Saint-Florent
+519|Niedermünster|Église|Saint-Nicolas
+520|Paris|Chapelle|Sainte Chapelle
+521|Nancy|Palais|Ducs de Lorraine
+522|Coucy|Château|
+523|Orléans||
+524|Orléans|Cathédrale|
+525|Chartres||
+526|Mans (Le)||
+527|Mans (Le)|Cathédrale|
+528|Biarritz|Église|Sainte-Eugénie
+529|Biarritz||
+530|Luçon|Cathédrale|
+531|Gournay||
+532|Loroux-Bottereau|Église|
+533|Pouliguen (le)|Église|
+534|Sorinières (Loire-Atlantique)|Église|
+535|Saint-Laurent-sur-Sèvre|Chapelle|Soeurs de la Sagesse
+536|Mesnard (Vendée)|Chapelle|
+537|Haye (la) (Loire-Atlantique)|Chapelle|
+538|Saffré|Église|
+539|Saint-Malo de Guersac|Église|
+540|Grossac|Église|
+541|chauvé|Église|
+542|Marais (les) (Loire-Atlantique)|Chapelle|
+543|Loire-Inférieure||
+544|Saint-Geniez (Aveyron)||
+545|Rodez|Préfecture|
+546|Rodez|Séminaire|
+547|Conques|Église|
+548|Rodez|Cathédrale|
+549|Yonne||
+550|Auxerre|Hôpital psychiatrique|Asile d'aliénés
+551|Auxerre|Prison|
+552|Sens||
+553|Sens|Cathédrale|
+554|Nevers||
+555|Nevers|Cathédrale|
+556|Nevers|Évêché|Palais épiscopal
+557|Nevers|Séminaire|
+558|Saint-Florentin (Yonne)|Église|
+559|Saint-Paul de Fenouillet||
+560|Constantine (Algérie)||
+561|Constantine (Algérie)|Théâtre|
+562|Constantine (Algérie)|Hôpital|
+573|Constantine (Algérie)|Orphelinat|Alsace-Lorraine
+574|Constantine (Algérie)|Immeuble|Doua-el-Bey
+576|Sétif|Groupe scolaire|
+577|Philippeville|Poste|
+578|Laval||
+579|Laval|Cathédrale|
+580|Laval|Séminaire|Grand séminaire
+581|Nancy||
+582|Saint-Germain-en-Laye||
+583|Meaux||
+584|Poitiers||
+585|Poitiers|Cathédrale|
+586|Bourbon-Vendée|École supérieure|
+587|Bourbon-Vendée|École primaire|
+588|Dordogne||
+589|Périgueux|Séminaire|
+590|Périgueux|Cathédrale|Saint-Front
+591|Brantôme|Église|
+592|Limoges|Séminaire|
+593|Haute-Vienne||
+594|Limoges|Palais de justice|Tribunal
+595|Lozère||
+596|Gard||
+597|Nîmes|Église|Saint-Paul
+598|Nîmes|Cathédrale|
+599|Rochelle (la)||
+600|Eure||
+601|Louviers|Église|
+602|Évreux|Tour|Tour de l'horloge
+603|Conches|Flèche|
+604|Évreux|Séminaire|
+605|Lot-et-Garonne||
+606|Ollans (Doubs)||
+607|Granville|École supérieure|
+608|Grande-Rue|École supérieure|
+609|Franche-Comté||
+610|Vienne (dép)||
+611|Alençon|Église|
+612|Beaune|Abattoirs|
+613|Neuilly|Hôtel de ville|Mairie
+614|Pantin|Hôtel de ville|Mairie
+615|Paris|Immeuble de rapport|(Rue de Rome)
+616|Paris|Immeuble de rapport|(Rue Rochechouart)
+617|Paris|Hôtel|
+618|Auxerre|École normale|
+619|Parthenay|École normale|
+620|Château-Thierry|Hôtel de ville|Mairie
+621|Meaux|Palais de justice|Tribunal
+622|Suresnes|École primaire|
+623|Suresnes|Hôtel de ville|Mairie
+624|Charente-Inférieure||
+625|Charente-Inférieure|Hôpital psychiatrique|Asile d'aliénés
+626|Rochefort|Séminaire|
+627|Rochefort|Prison|
+628|Saintes|Prison|
+629|Rochelle (La)|Lycée|
+630|Rochelle (La)|Bibliothèque|
+631|Rochelle (La)|Musée|Cabinet d'histoire naturelle
+632|Rochefort|Théâtre|
+633|Saint-Jean-d'Angély|Hospice|Asile
+634|Saintes|Église|Saint-Vivien
+635|Bois|Église|
+636|Loix|Église|
+637|Ars|Église|
+638|Rochelle (La)|Cathédrale|
+639|Étoges (Marne)||
+640|Épernay||
+641|Bercenay-en-Othe (Aube)|Église|
+642|Coursan|Église|
+645|Bar-sur-Aube|Église|
+646|Troyes|Église|Saint-Martin
+647|Troyes|Usine|Vanarieu-Derrey
+648|Breuvery (Marne)||
+649|Reims|Palais de justice|Tribunal
+650|Reims|Église|Saint-Rémy
+651|Reims|Église|Saint-Jacques
+652|Reims|Hôpital|
+653|Reims|Hôtel de ville|Mairie
+654|Reims|Marché|
+655|Reims|École primaire|
+656|Reims|Église|Saint-Thomas
+657|Reims|Caserne|
+658|Reims|Caserne|Gendarmerie
+659|Marne||
+660|Marne|Séminaire|
+661|Épinal||
+662|Saint-Dié||
+663|Paris|Palais|Tuileries
+664|Saint-Claude||
+665|Saint-Claude|Cathédrale|
+666|Vic-de-Bigorre||
+667|Tarbes|Abattoirs|
+668|Tarbes|Bureau d'octroi|
+669|Tarbes|Fontaine|
+670|Vic-de-Bigorre|Hôtel de ville|Mairie
+671|Vic-de-Bigorre|École primaire|
+672|Labassère|Église|
+673|Escoubes|Église|
+674|Bagnères-de-Bigorre|Chapelle|Soeurs de Nevers
+675|Beaumarchés (Gers)|Église|
+676|Tarbes|Cathédrale|
+677|Nanterre|Prison|
+678|Trouville|Casino|
+679|Lille|Église|Saint-Michel
+680|Bordeaux|Université|Faculté de médecine
+681|Levallois-Perret|Groupe scolaire|
+682|Vincennes|Hôtel de ville|Mairie
+683|Montrouge|Église|Saint-Pierre
+684|Carcassonne||
+685|Carcassonne|Église|Saint-Nazaire
+686|Béteilles (Aveyron)||
+687|Bastide (La) (Lozère)||
+688|Saint-Aubin-les-Forges (Nièvre)||
+689|Nièvre||
+690|Oran|Palais de justice|Tribunal
+691|Oran|Caserne|Gendarmerie
+692|Nevers|Musée|
+693|Thonon|Groupe scolaire|
+694|Genève|Collège|La Prairie
+695|Genève|Cathédrale|
+696|Charité-sur-Loire|Hôpital psychiatrique|Asile d'aliénés
+697|Château-Chinon|Sous-préfecture|
+698|Sémelay|Église|
+699|Pyrénées-Orientales||
+700|Corse||
+701|Ajaccio|Caserne|Gendarmerie
+702|Corse|Hôtel de voyageurs|Cyrnos-Palace
+703|Boulogne-sur-Seine||
+704|Aurillac|Caserne|Gendarmerie
+705|Lot||
+706|Cahors|Cathédrale|Saint-Etienne
+707|Nîmes|Église|
+708|Nîmes|École primaire|
+709|Nîmes|Salle d'asile|Ecole maternelle Grande-Combe
+710|Maisons-Alfort|École professionnelle|Ecole vétérinaire
+711|Lyon|École professionnelle|Ecole vétérinaire
+712|Paris|Palais|Palais-Royal
+713|Paris|Théâtre|Théâtre français
+714|Paris|Usine|Manufacture des Gobelins
+715|Paris|Monument|(Rue d'Anjou)
+716|Tulle|Séminaire|Grand séminaire
+717|Paris|Palais|Conseil d'Etat
+718|Barcelone||
+719|Toulouse||
+720|Haute-Garonne||
+721|Aude||
+722|Carcassonne|Prison|
+723|Narbonne|Caserne|Gendarmerie
+724|Narbonne|Palais de justice|Tribunal
+725|Limoux|Prison|
+726|Limoux|Palais de justice|Tribunal
+727|Castelnaudary|Marché|Halle au blé
+728|Carcassonne|Palais de justice|Tribunal
+729|Carcassonne|Chapelle|Radulphe
+730|Chalabre|Château|
+731|Belvèze|Château|
+732|Pennautier|Château|
+733|Redorte (La)|Château|
+734|Auch||
+735|Vendée||
+736|Morbihan||
+737|Meurthe||
+738|Maréville|Hospice|Asile
+739|Nancy|Prison|Maison de correction
+740|Nancy|Caserne|Gendarmerie
+741|Nancy|Séminaire|
+742|Nancy|Gare|
+743|Gap||
+744|Lyon|Théâtre|
+745|Chalon-sur-Saône|Cathédrale|
+746|Lyon|Palais de justice|Tribunal
+747|Belley||
+748|Belley|Cathédrale|
+749|Viviers|Cathédrale|
+750|Roanne|Église|Saint-Etienne
+751|Oyonnax|Église|
+752|Saint-Vincent de Reins|Église|
+753|Afrique du Nord||
+754|Kouba|Séminaire|Grand séminaire
+755|Alger|Séminaire|Petit séminaire Saint-Eugène
+756|Loiret||
+757|Basse-Bretagne||
+758|Oranie||
+759|Paris|Ministère|Finances
+760|Oran||
+761|Dôle|Hôtel de ville|Mairie
+763|Montsort|Église|
+764|Paris|Préfecture de police|
+765|Foix||
+766|Pamiers|Séminaire|
+767|Pamiers|Cathédrale|
+768|Mirepoix|Cathédrale|
+769|Samothrace||
+770|Paris|Cimetière|Père-Lachaise
+771|Paris|Église|Sacré-Cœur de Montmartre
+772|Odessa||
+773|Paris||(Avenue de Clichy)
+774|Paris||(Avenue d'Iéna)
+775|Paris||(Rue de Prony)
+776|Paris||(Rue Ampère)
+777|Charenton (Rue Zone)||
+778|Paris||(Rue Jouffroy)
+779|Paris||(Rue Bourseault)
+780|Paris||(Rue La Condamine)
+781|Samois|Maison|
+782|Royan|Maison|
+783|Roanne|Hôtel de ville|Mairie
+784|Fleyriat (Ain)|Château|
+785|Villers (Loire)|Église|
+786|Saint-Cyr-les-Vignes (Loire)|Église|
+787|Paris|Banque|Comptoir d'escompte
+788|Lamballe|Église|
+789|Saint-Pol-de-Léon|Église|
+790|Dol|Église|
+791|Dinan||
+792|Pleyben||
+793|Ham|Église|
+794|Nesle|Église|
+795|Athies|Église|
+796|Chamarande (Loire)|Château|
+797|Mont-Saint-Michel||
+798|Roanne|Église|Notre-Dame des Victoires
+799|Ajaccio|Cathédrale|
+800|Bordeaux|Cathédrale|
+801|Bordeaux|Église|
+802|Châteauroux||
+803|Abeville|Collège|
+804|Thuison (faubourg)|Groupe scolaire|
+805|Arras|Hôtel de ville|Mairie
+806|Arras|Banque|Caisse d'épargne
+807|Savoie||
+808|Argenteuil||
+809|Paris|Banque|Banque de France
+810|Paris|Porte|(Rue de la Vrillères)
+811|Paris|Immeuble|(Rue Croix-des-Petits-Champs)
+812|Albi|Cathédrale|
+813|Hazebrouck||
+814|Falaise|Château|
+815|Lisieux|Église|Saint-Pierre
+816|Saint-Sauveur le vicomte (Manche)|Château|
+817|Bordeaux|Tour|Pey-Berland
+818|Braisne|Église collégiale|Collégiale
+819|Marseille|Château|
+820|Beauvais|Cathédrale|Basse-œuvre
+821|Tlemcen||
+822|Marseille||
+823|Villersexel (Haute-Saône)|Château|
+824|Avignon||
+825|Lille||
+826|Cateau-Cambrésis||
+827|Mans (Le)|Chapelle|Visitation
+828|Nîmes||
+829|Paris|Palais|Élysée
+830|Évreux||
+831|Sarthe||
+832|Mayenne||
+833|Pupetières|Château|
+834|Vichy|Gare|
+835|Mont (Seine-et-Marne)|Gare|
+836|Mans (Le)|Chapelle|Saint-Joseph
+837|Suresnes|Maison|
+838|Ferté-Bernard|Hôtel de ville|Mairie
+839|Toulouse|Musée|
+840|Evreux|Collège|Saint-François-de-Salles
+841|Vernon (Eure)|Chapelle|Soeurs-garde-malades
+842|Vienne (Autriche)||
+843|Vienne||
+844|Salins (Jura)|Église|Saint-Anatole
+845|Saint-Marcel (Indre)|Église|
+846|Ferté-Bernard|Église|Notre-Dame-des-Marais
+847|Saint-Désiré (Allié)|Église|
+848|Baume-les-Messieurs|Église|
+849|Jublains (Mayenne)|Camp romain|
+850|Ébreuil (Allier)||
+851|Saint-Omer|Église|Notre-Dame
+852|Saint-Denis||
+853|Conches||
+854|Quilleboeuf||
+855|Harcourt (Eure)||
+856|Roë (La) (Mayenne)||
+857|Gargilesse (Indre)||
+858|Saint-Genou||
+859|Neuvy-Saint-Sépulcre||
+860|Méobecq||
+861|Ciron||
+862|Saint-Michel-en-Brenne (Eure)||
+863|Bernay-sur-Eure||
+864|Yzeure||
+865|Montet||
+866|Malicorne||
+867|Huriel||
+868|Chapelande (la) (Allier)||
+869|Château-Meillant (Cher)||
+870|Dreux|Hôtel de ville|Mairie
+871|Dreux|Église|Saint-Pierre
+872|Lude (Le) (Sarthe)|Château|
+873|Vernon (Eure)|Église|
+874|Saint-Omer|Abbaye|Saint-Bertin
+876|Tillères-sur-Avre (Eure)|Église|
+877|Broglie|Église|
+878|Rugles|Église|
+879|Appeville|Église|
+880|Evreux|Église|Saint-Taurin
+881|Grand-Andelys (Le)|Église|
+882|Fougères|Château|
+883|Vitré|Église|
+884|Gallardon|Église|
+885|Boulogne-sur-Seine|Église|
+886|Laval|Château|
+887|Chatel-Montagne|Église|
+888|Ebreuil|Église|
+889|Seine-et-Marne||
+890|Allier||
+891|Cher||
+892|Puy-de-Dôme||
+893|Indre||
+894|Creuse||
+895|Moulins||
+896|Hauteville (Haute-Savoie)||
+897|Sceaux||
+898|Orne||
+899|Alençon||
+900|Thiais||
+901|Montmorency||
+902|Bayeux|Séminaire|
+903|Bayeux|Évêché|Palais épiscopal
+904|Figeac||
+905|Toulouse|Université|Faculté des sciences
+906|Toulouse|Lycée|
+907|Toulouse|Place|Capitole
+908|Toulouse|Théâtre|
+909|Ravaille|Château|
+910|Cognac||
+911|Guéret|Lycée|
+912|Albertville||
+913|Albertville|Église|
+914|Ugine|Église|
+915|Frontenax|Église|
+916|Thénésol|Église|
+918|Grésy-sur-Isère|Hôtel de ville|Mairie
+919|Grésy-sur-Isère|Tribunal|Justice de Paix
+920|Évian-les-Bains|Collège|
+921|Bassens (Savoie)|École primaire|
+922|Bassens (Savoie)|Hôpital psychiatrique|Asile d'aliénés
+923|Houdicourt (Ardennes)||
+924|Yport (Seine-Inférieure)||
+925|Mont-de-Marsan|Banque|Banque de France
+926|Lyon|Cathédrale|
+927|Collonges (Rhône)|Maison|
+928|Cenves (Rhône)|Église|
+929|Cenves (Rhône)|École primaire|
+930|Cenves (Rhône)|Hôtel de ville|Mairie
+931|Lentilly|Château|
+932|Oullins|Maison|
+933|Lyon|Maison|(Perrache)
+935|Lyon|Immeuble de rapport|Cours Charlemagne
+936|Lyon|Salle d'asile|Ecole maternelle (Sainte-Irénée)
+937|Lyon|École primaire|(Sainte-Irénée)
+938|Vals (Ardèche)|Chapelle funéraire|
+939|Valsonne (Rhône)|Église|
+940|Mulatière (La) (Rhône)|Maison|
+941|Saint-Rambert (Ain)|Maison|
+942|Périgord||
+943|Chancelade|Chapelle|
+944|Paris|Théâtre|Comédie Française
+945|Bourget (le)|Monument|
+946|Moulins (les)|Maison|
+947|Asnières|Maison|
+948|Paris|Théâtre|Comédie parisienne
+949|Paris|Hôtel|(Rue Gourgaud)
+951|Paris|Pavillon d'exposition|Exposition universelle de Paris de 1878
+952|Saint-Cloud|Jardin|Parc Montretout
+953|Saint-Thibault (Seine-et-Marne)|Jardin|Parc Montretout
+954|Saint-Thibault (Seine-et-Marne)|Château|
+955|Roissy|Château|
+956|Blois|Usine|Joly
+957|Hyères (Quartier de l'Hermitage)|Hôtel de voyageurs|
+958|Paris|Usine|Entrepôts Lange (La Villette)
+959|Paris||(Rue de la Terrasse)
+960|Paris|Usine|Atelier (Rue de Commynes)
+961|Paris|Immeuble de rapport|(Rue Vieille-du-Temple)
+962|Bruyères (les) (Seine-et-Oise)|Château|
+963|Puteaux|Maison|
+964|Paris|Immeuble de rapport|(Rue Boissière)
+965|Paris|Immeuble de rapport|(Rue Lauriston)
+966|Paris|Hôpital|(Faubourg Saint-Honoré)
+967|Compiègne||
+968|Seine-Inférieure||
+969|Rouen|Archevêché|Palais épiscopal
+970|Rouen|Église|Saint-Ouen
+971|Douai||
+972|Douai|Lycée|
+973|Douai|Église|Saint-Jacques
+974|Paris|Église|Trinité (rue de Clichy)
+975|Tréguier|Cathédrale|
+976|Mont-Saint-Michel|Abbaye|
+977|Paris|Groupe scolaire|XVe Arrondissement
+978|Paris|Hôtel de ville|Marie XVe Arrondissement
+979|Châteaudun|Château|
+980|Trouville|Maison|Honoré
+981|Pont-à-Mousson||
+982|Pierrefitte (Seine)||
+983|Mont-Saint-Michel|Prison|
+984|Mesle (Sarthes)|Église|
+985|Garchizy-Fourchambault (Nièvre)||
+986|Nice|Maison|
+987|Nice|École supérieure|Ecole d'art décoratif
+988|Nice|Préfecture|
+989|Nice|Groupe scolaire|(Rue Vernier)
+990|Nice||
+991|Hérault|Prison|
+992|Hérault||
+993|Decize||
+994|Nevers|Église|Saint-Etienne
+995|Plagny-lès-Nevres|Maison|
+996|Fourchambault|Maison|
+997|Givry|Maison|
+998|Montpellier|Préfecture|
+999|Lodève|Prison|
+1000|Bayonne|Marché|
+1001|Bayonne|Abattoirs|
+1002|Mâcon|Préfecture|
+1003|Mâcon|École normale|
+1004|Cluny|École professionnelle|
+1005|Saint-Martin-de-Sénozan|Église|
+1006|Toulon-sur-Arroux|Église|
+1008|Flacé-lès-Mâcon|Église|
+1009|Cuiseaux (Saône-et-Loire)|Église|
+1010|Burnand|Château|
+1011|Brancion (Saône-et-Loire)|Château|
+1012|Epignac-de-Chagny|Hôtel de ville|Mairie
+1013|Epignac-de-Chagny|École primaire|
+1014|Saint-Gengoux-le-Royal|Hôtel de ville|Mairie
+1015|Saint-Gengoux-le-Royal|École primaire|
+1016|Ville-lès-Azely (Nièvre)|Église|
+1017|Sougy|Château|
+1018|Toury|Château|
+1019|Decize|Groupe scolaire|
+1020|Decize|Banque|
+1021|Saint-Germain|Groupe scolaire|
+1022|Arbouse|Groupe scolaire|
+1023|Dhéré|Château|
+1024|Vieux-Viviers (Nièvre)|Château|
+1025|Salerne|Gare|
+1026|Marsala|Gare|
+1027|Trapani|Gare|
+1028|Palerme||
+1029|Pouilly-sur-Loire|Groupe scolaire|
+1030|Fours|Groupe scolaire|
+1031|Saint-Denis-du-Gastinet|Presbytère|
+1032|Paris|Palais|Louvre
+1033|Paris|Maison|Petites soeurs des pauvres (Rue Notre-Dame des Champs)
+1034|Paris|Chapelle|Oblats (rue Saint-Pétersbourg)
+1035|Paris|Chapelle|Barnabites (rue de valois du Roule)
+1036|Paris|Chapelle|Grande chapelle des Allemands (rue Lafayette)
+1037|Paris|Chapelle|Sainte-Rosalie (rue du Petit-Gentilly)
+1038|Paris|Chapelle|Capucins (rue de la Santé)
+1039|Paris|Chapelle|Terre-Sainte (rue des Fourneaux)
+1040|Arcueil|Collège|Albert-le-Grand
+1041|Paris|Église|Notre-Dame des Victoires
+1042|Comfort (Ain)|Couvent|Soeurs de Saint-Vincent-de-Paul
+1043|Paris|École primaire|(Rue d'Alleray)
+1044|Paris|École primaire|(rue de l'Ouest)
+1045|Paris|Chapelle|Curé de Saint-Sulpice (rue de l'Ouest)
+1046|Paris|Hôpital|Enfants incurables (Vaugirard)
+1047|Paris|Monastère|Dames carmélites (rue de Messine)
+1048|Saint-Nicolas (Haut-Rhin)|Chapelle|Dames dominicaines
+1049|Mossoul|Chapelle|Dominicains
+1050|Limésy (Seine-Inférieure)|Château|Château du comte de Bagneux
+1051|Rennes|Château|Château du marquis de Langle
+1052|Paris|Hôtel|Hôtel du comte de Barthélémy (rue de Hamboug)
+1053|Paris|Hôtel|Hôtel du commandant Cosnier (rue de Hamboug)
+1054|Paris|Hôtel|(rue d'Assas)
+1055|Paris|Maison|Maison de Poussielgue (rue Cassette)
+1056|Paris|Maison|(boulevard du prince-Eugène)
+1057|Juigné (Sarthe)|Château|Château du marquis de Juigné
+1058|Paris|Maison|(rue de l'Ouest)
+1059|Paris||(rue Royale)
+1060|Paris|Abbaye|Abbaye aux Bois (rue de Sèvres)
+1062|Tournai (Belgique)||
+1063|Lyon|Monument|Monument à André-Marie Ampère
+1064|Martinière (La)|Collège|
+1065|Lyon|École professionnelle|Service de santé militaire
+1066|Paris|Église|Saint-Sulpice
+1067|Villerbanne|Église|
+1068|Lyon|Abattoirs|
+1069|Martinière (La)|École professionnelle|Ecole industrielle
+1070|Fribourg (Suisse)|Pont|
+1071|Blacé|Église|
+1072|Charbonnières (Rhône)|Église|
+1073|Fareins|Église|
+1074|Saint-Martin du Mont (Ain)|Église|
+1075|Brou|Église|Notre-Dame
+1076|Newcastle||
+1077|Belley|Évêché|Palais épiscopal
+1078|Belley|Séminaire|
+1079|Brou|Cathédrale|
+1080|Villebois|Église|
+1081|Guérins|Église|
+1082|Miribel|Église|
+1083|Saint-Laurent|Église|
+1084|Bonregard|Église|
+1085|Domsure|Église|
+1086|Meximieux-de-Rives|Église|
+1087|Bellegarde|Église|
+1088|Meximieux-de-Rives|Séminaire|
+1089|Bourg|Noviciat|Noviciat des religieux de Saint-Joseph
+1090|Mâcon|Église|Saint-Pierre
+1091|Echallon|Église|
+1092|Lagnieu|Église|
+1093|Saint-Cyr-sur-Menthon|Église|
+1094|Marboz|Église|
+1095|Pont-d'Ain|Église|
+1096|Saint-Martin du Frêne|Église|
+1097|Loyettes|Église|
+1098|Fontaines|Église|
+1099|Trévoux|Église|Ursulines
+1100|Lyon|Hôtel|Beaux-Arts (rue d'Algérie)
+1101|Bourg (près de)|Hôpital psychiatrique|Asile d’aliénés Saint-Georges
+1102|Nouvelle-Orléans||
+1103|Paris|Bibliothèque|Arsenal
+1104|Paris|Théâtre|Opéra comique
+1105|Clermont (Oise)|Prison|
+1106|Marseille|Château|Paulin-Talabot
+1107|Roubaix||
+1108|Roubaix|École professionnelle|Arts industriels
+1109|Meaux|Séminaire|Petit séminaire
+1110|Armentières|École primaire|
+1111|Coulommes|École primaire|
+1112|Courtry|École primaire|
+1113|Crégy|École primaire|
+1114|Etripilly|École primaire|
+1115|Forfry|École primaire|
+1116|Fresnes|École primaire|
+1117|Poincy|École primaire|
+1118|Vaucourtois|École primaire|
+1119|Vinantes|École primaire|
+1120|Charny|Église|
+1121|Werny|Église|
+1122|Saint-Jean-des-deux-Jumeaux|Église|
+1123|Dammartin-en-Goêle|Église|
+1124|Forfry|Église|
+1125|Fresnes|Église|
+1126|Nanteuil-lès-Meaux|Église|
+1127|Quincy|Église|
+1128|Aisne||
+1129|Landes||
+1130|Sens|Archevêché|Palais épiscopal
+1131|Pontonx-sur-Adour|Église|
+1132|Mende|Banque|Banque de France
+1133|Meaux|Banque|Banque de France
+1134|Belfort|Banque|Banque de France
+1135|Beauvais|Banque|Banque de France
+1136|Cahors|Banque|Banque de France
+1137|Troyes|Banque|Banque de France
+1138|Bayonne|Banque|Banque de France
+1139|Tarbes|Banque|Banque de France
+1140|Chambéry|Banque|Banque de France
+1141|Chaumont|Banque|Banque de France
+1142|Saint-Quentin|Banque|Banque de France
+1143|Rochelle (La)|Banque|Banque de France
+1145|Hagetmau (Landes)|Église|
+1146|Palaiseau|École primaire|
+1147|Paris|Immeuble|(rue Jacquement)
+1148|Paris|Immeuble|(avenue de Versailles)
+1149|Meaux|Hospice|Asile
+1150|Mantes|Église collégiale|Collégiale
+1151|Andelys (Les)|Église|
+1152|Luxeuil|Église abbatiale|Abbatiale
+1153|Gassicourt|Église|
+1154|Saint-Menoux|Église|
+1155|Vétheuil|Église|
+1158|Saint-Pierre de Dailleul|Église|
+1159|Portmort (Eure)|Église|
+1160|Limay|Église|
+1161|Langres||
+1162|Coutances|Séminaire|
+1163|Mantes|Église|
+1164|Besançon|Évêché|Palais épiscopal
+1165|Longeville|Église|
+1166|Langres|Cathédrale|
+1167|Epine (L')|Église|Notre-Dame
+1169|Bayonne|Évêché|Palais épiscopal
+1170|Bayonne|Séminaire|
+1171|Bourges|Cathédrale|
+1172|Moulins|Cathédrale|
+1173|Biarritz|Maison|Villa de l'Impératrice
+1174|Moulins|Théatre|
+1175|Tarbes|Séminaire|
+1176|Auch|Prieuré|Ursulines
+1177|Plaisance|Flèche|
+1178|Condom (quartier Saint-Michel)|Église|Saint-Michel
+1179|Peyrehorade (Landes)|Église|
+1180|Soustons|Église|
+1181|Tartas|Église|
+1182|Lourdes|Église|Notre-Dame
+1183|Bayonne|Église|Saint-André
+1184|Saint-Hippolyte (Gard)||
+1185|Paris|Hospice|Asile Quinze-Vingts
+1186|Montjean (Maine-et-Loire)||
+1187|Pincé|Hôtel|
+1188|Angers|Haras|Dépôt d'étalons
+1189|Maine-et-Loire||
+1190|Chemillé|Église|Notre-Dame
+1191|Angers|Hôtel|
+1192|Angers|Maison|
+1193|Angers|École primaire|
+1194|Angers|École normale|
+1195|Angers|Église|Saint-Jacques
+1196|Brissac|Château|
+1197|Bourg-en-Bresse||
+1198|Ardentes (Indre)|Église|Saint-Martin
+1199|Chapelle Saint-Mesmin (La)|Groupe scolaire|
+1200|Bordeaux-les-Rouches|Église|Eglise
+1201|Espieds|Église|
+1202|Roudret|Église|
+1203|Châtillon-sur-Loire|Église|
+1204|Rucy|Église|
+1205|Saint-Syphare|Église|
+1206|Saint-Syphare|Chapelle|
+1207|Bouzy|Clocher|
+1208|Chapelon|Clocher|
+1209|Bussière (La)|Clocher|
+1210|Sully-la-Chapelle|Clocher|
+1211|Ingrandes|Église|
+1212|Coinces|Église|
+1213|Trainou|Église|
+1214|Trinay|Église|
+1215|Baccon|Église|
+1216|Murville|Église|
+1217|Orléans|Église|Saint-Donatien
+1218|Coinces|Presbytère|
+1219|Malesherbes|Presbytère|
+1220|Jargeau|Presbytère|
+1221|Combreux|Presbytère|
+1222|Bouzy|Presbytère|
+1223|Orléans|École normale|
+1224|Mardié|Maison d'école|
+1225|Gidy|Maison d'école|
+1226|Seichebrières|Maison d'école|
+1227|Chaussy|Maison d'école|
+1228|Trainou|Maison d'école|
+1229|Chapelle-Saint-Mesmin (La)|Maison d'école|
+1230|Yèvres-le-Châtel|Maison d'école|
+1231|Tavers|Maison d'école|
+1232|Jargeau|Hospice|Asile
+1233|Beaugency|Marché|
+1234|Jargeau|Marché|
+1235|Ferrières|Église|
+1236|Saint-Benoit-sur-Loire|Église|
+1237|Cléry|Église|
+1238|Germiny-des-Prés|Église|
+1239|Provins|Tour|Tour César
+1240|Bourges|Hôtel de ville|Mairie
+1241|Lorris|Hôtel de ville|Mairie
+1242|Valence|Évêché|Palais épiscopal
+1243|Valence|Séminaire|
+1244|Crépol|Église|
+1245|Valence|École normale|
+1246|Luc (Drôme)|Église|
+1247|Saint-Victor (Ardèche)|Église|
+1248|Valence|Église|Saint-Jean
+1249|Cheylard (Ardèche)|Église|
+1250|Suze-la-Rousse (Drôme)|Église|
+1251|Pierrelate (Drôme)|Église|
+1252|Saint-Jean-en-Royans (Drôme)|Hospice|Asile
+1253|Puy-Saint-Martin (Le) (Drôme)|Église|
+1254|Die|Cathédrale|
+1255|Romans|Église collégiale|Collégiale Saint-Bernard
+1256|Valence|Pendentif|
+1257|Romans||
+1258|Saint-Waast|Évêché|Palais épiscopal
+1259|Arras|Séminaire|Petit séminaire
+1260|Arras|Cathédrale|
+1261|Arras|Préfecture|
+1262|Arras|Prison|
+1263|Boulogne-sur-Seine|Palais de justice|Tribunal
+1264|Vatican||
+1265|Orange||
+1266|Marseille|Cathédrale|
+1267|Marseille|Basilique|Notre-Dame de la Garde
+1268|Néris-les-Bains|Thermes|Etablissement thermal
+1269|Moulins|Hôpital psychiatrique|Asile d'aliénés
+1270|Moulins|Hôpital|
+1271|Moulins|Chapelle|Carmélites
+1272|Moulins|Église|Sacré-Coeur
+1273|Saint-Renoux|Église|
+1274|Bourbon-l'Archambault|Église|
+1275|Moulins|Musée|
+1276|Saint-Germain-en-Laye|Musée|
+1277|Saint-Dié|Musée|
+1278|Orléans|Musée|
+1279|Havre (Le)||
+1280|Marseille|Musée|
+1281|Toulouse|Basilique|Saint-Sernin
+1282|Braqueville|Hospice|Asile
+1283|Saint-Martin du Touch|Église|
+1284|Noé|Hôtel de ville|Mairie-école
+1285|Lauriac|Marché|Halle
+1286|Longages|Église|
+1287|Lherm|Église|
+1288|Martres-Tolosanes|Église|
+1289|Venerque|Église|
+1290|Saint-Lys-Fenouillet|Église|
+1291|Saint-Léon|Église|
+1292|Saman|Église|
+1293|Toulouse|Prison|
+1294|Grenade|Abattoirs|
+1295|Toulouse|Marché|(Place des Carmes)
+1296|Toulouse|Marché|(place de la Pierre)
+1297|Toulouse|Marché|Halle au blé
+1298|Carbonne|École primaire|
+1299|Aussonne|École primaire|
+1300|Rieumes|École primaire|
+1301|Rieumes|Marché|Halle
+1302|Toulouse|Immeuble de rapport|(place Mage)
+1303|Toulouse|Immeuble de rapport|(rue Jules-de-Rességuier)
+1304|Toulouse|Immeuble de rapport|(rue Alsace-Lorraine)
+1305|Beaupuy|Église|
+1306|Villemur|Église|
+1307|Gagnac|Église|
+1308|Castelginest|Hôtel de ville|Mairie-école
+1309|Lanta|Hôtel de ville|Mairie-école
+1310|Auzielle|Presbytère|
+1311|Villemur|Presbytère|
+1312|Launac|Marché|Halle
+1313|Villedieu (La) (Lozère)||
+1314|Saint-Sauveur de Ginestoux|Église|
+1315|Champerboux|Église|
+1316|Saint-Paul-le-Froid|Église|
+1317|Mende|Café|Café du Cercle
+1318|Born|Presbytère|
+1319|Pelouse|Presbytère|
+1320|Saint-Sauveur|Presbytère|
+1321|Chastel-Nouvel|Presbytère|
+1322|Cabrières|Moulin|
+1323|Chassérades|Moulin|
+1324|Folleville|Château|
+1325|Poitiers|Église|Saint-Hilaire le Grand
+1326|Sainte-Radegonde|Église|
+1327|Nouaillé|Église|
+1328|Châtillon-sur-Indre|Église|
+1329|Châtellerault|Église|Saint-Jean l'Évangéliste
+1330|Poitiers|Chapelle|Sainte-Croix
+1331|Saint-Hilaire-entre-les-Églises|Église|
+1332|Lusignan|Hôpital|
+1333|Poitiers|Couvent|Dominicains
+1334|Poitiers|Université|Faculté de théologie
+1335|Beauchêne (Vendée)|Couvent|
+1336|Forges (Vienne)|Château|
+1337|Moussais (Vienne)|Château|
+1338|Guillemont (Indre-et-Loire)|Château|
+1339|Loudigny (Charente)|Château|
+1340|Poitiers|Café|Café de la Paix
+1341|Ain||
+1342|Bourg|Caserne|Gendarmerie
+1343|Morez|Hôtel de ville|Mairie
+1344|Morez|Groupe scolaire|
+1345|Creusot|Groupe scolaire|
+1346|Cuisery (Saône-et-Loire)|Monastère|La Chaux
+1347|Cuisery|Chapelle|
+1348|Joncy (Saône-et-Loire)|Église|
+1349|Neuville-les-Dames (Ain)|Église|
+1350|Brienne (Saône-et-Loire)|Église|
+1351|Genète (la)|Église|
+1352|Cuisery|Maison|Célinie
+1353|Andilleys (Saône-et-Loire)|Château|
+1354|Beaujeu|Château|
+1355|Cluny|Abbaye|
+1356|Pontcharrat (Ain)|Château|
+1357|Bourg|Palais de justice|Tribunal
+1358|Tenay|École primaire|
+1359|Thoissey|École primaire|
+1360|Mâcon|Fonderie|Fonderie de bronze et des cuivreries
+1361|Gex|Palais de justice|Tribunal
+1362|Ain|Préfecture|
+1363|Bourg|Lycée|
+1364|Châtillon-sur-Chalaronne|Église|
+1365|Villemotier|Église|
+1366|Villars-les-Dombes|Église|
+1367|Cuisery|Église|
+1368|Laguière||
+1369|Villebois||
+1370|Bourg||
+1371|Marboy||
+1372|Fontenay-le-Comte||
+1373|Poitou||
+1374|Aunis||
+1375|Saintonge||
+1376|Toulouse|Monument|Monument dédié à Sainte Germaine (place Saint-Geoges)
+1377|Toulouse|Cathédrale|
+1378|Gironde||
+1379|Paris|Arènes|Arènes de Lutèce
+1380|Castellane|Église|
+1381|Seyne (La)|Église|
+1382|Allos|Église|
+1383|Bayons|Église|
+1384|Basses-Alpes||
+1385|Saumur||
+1386|Alger|Cathédrale|Saint-Philippe
+1387|Alger|Église|Notre-Dame d'Afrique
+1388|Saint-Jouin de Milly  (Deux-Sèvres)|Église|
+1389|Anjou||
+1390|Montauban|Abattoirs|
+1391|Montauban|Marché|Halle aux grains
+1392|Montauban|Banque|Banque de France
+1393|Montauban|Caserne|Quartiers de cavalerie
+1394|Montauban|Lycée|
+1395|Montauban|Lycée|
+1396|Nègrepelisse|Groupe scolaire|
+1397|Septfonds|École primaire|
+1398|Verfeil|Hôtel de ville|Mairie-école
+1399|Caylus (Tarn-et-Garonne)|École primaire|
+1400|Merles|Église|
+1401|Gasseras|Église|
+1402|Villemade (Tarn-et-Garonne)|Église|
+1403|Villebourdon|Église|
+1404|Laval|Bibliothèque|
+1405|Évron|Église|
+1406|Laval|Hôtel|
+1407|Laval|Maison|Goupil
+1408|Laval|Lycée|
+1409|Gorron|École primaire|
+1410|Bonchamp|École primaire|
+1411|Soulge|École primaire|
+1412|Drujollerie (la)|Château|
+1413|Guesse|Château|
+1414|Moselle||
+1415|Saint-Georges de Didonne (Charente-Maritime)||
+1416|Chesnel|Château|
+1417|Grandmoulin|Château|
+1418|Lafont (Charente)|Château|
+1419|Guéret|Église|
+1420|Chalard (le) (Haute-Vienne)|Église|
+1421|Dorat (le)|Église|
+1422|Solignac|Église|
+1423|Niort||
+1424|Pompey|Hospice|Asile Lasalle
+1425|Maréville|Hospice|Asile
+1426|Saint-Nicolas-de-Port||
+1427|Blénod-lès-Toul||
+1428|Saint-Nicolas-de-Port|Hospice|Asile Saint-François
+1429|Marancourt|Groupe scolaire|
+1430|Chaligny|Groupe scolaire|
+1431|Essey-lès-Nancy|Hôtel de ville|Mairie-école
+1432|Thorcy|Hôtel de ville|Mairie-école
+1433|Bouxier-aux-Dames|Hôtel de ville|Mairie-école
+1434|Gripport|Hôtel de ville|Mairie-école
+1435|Lucy|Hôtel de ville|Mairie-école
+1436|Baron|Hospice|Asile
+1437|Essey-lès-Nancy|Hospice|Asile
+1438|Aulnous|Usine|Saline
+1439|Gorze (Moselle)||
+1440|Gers||
+1441|Saint-Lumier-la-populeuse|École primaire|
+1442|Elise|École primaire|
+1443|Oger|École primaire|
+1444|Courtisols|École primaire|
+1445|Châlons-sur-Marne|École primaire|
+1446|Saint-Germain sur le Pré|Église|
+1447|Aigues-Mortes|Tour|Constances
+1448|Nîmes|Porte|Auguste
+1449|Pouzilhac|Église|
+1450|Salinelles|Église|
+1451|Nîmes|Couvent|P. Recollets
+1452|Nîmes.|Église|Sainte-Baudile
+1453|Lozère|Préfecture|
+1454|Saint-Albans|Hôpital psychiatrique|Asile d'aliénés
+1455|Mende|École normale|
+1456|Mende|École normale|
+1457|Mende|Prison|
+1458|Monthureux-sur-Saône (Vosges)||
+1459|Haute-Marne||
+1460|Haute-Saône||
+1461|Langres|Maison|Maison des dames de Saint-Maur
+1462|Langres|Chapelle|
+1463|Breteuil-sur-Oise||
+1464|Boves|Église|
+1465|Paris|Église|Saint-Philippe-du-Roule
+1466|Paris|Église|Saint-Pierre-du-Gros-Caillou
+1467|Paris|Église|Notre-Dame-de-Bonne-Nouvelle
+1468|Paris|Église|Saint-Denis du Saint-Sacrement
+1469|Paris|Église|Saint-Jean-Saint-François
+1470|Paris|Église|Sainte-Elizabeth
+1471|Paris|Hôtel|(rue de Londres)
+1472|Corbie|Église abbatiale|Abbatiale
+1473|Paris|Abbaye|Saint-Germain-des-Prés
+1474|Ivry||
+1476|Vendôme||
+1477|Beaumontel (Eure)|Église|
+1478|Évreux|Préfecture|
+1479|Verneuil (Eure)|Abattoirs|
+1480|Rouen||
+1481|Hautes-Alpes||
+1482|Paris|Porte|Saint-Martin
+1483|Paris|Bourse|
+1484|Tours|Cathédrale|
+1485|Maisons-Laffitte|Église|
+1486|Achères (Seine-et-Oise)|Église|
+1487|Maisons-Laffitte|Château|
+1488|Vannes|Séminaire|Grand séminaire
+1489|Maubeuge||
+1490|Saint-Yon|Hôpital psychiatrique|Asile d'aliénés
+1491|Charenton|Hôpital|
+1492|Cologne|Cathédrale|
+1493|Yvetot (Seine-Maritime)|Séminaire|
+1494|Yvetot (Seine-Maritime)|Hospice|Asile
+1495|Fécamp|Église|Saint-Étienne
+1496|Blois|Église|Saint-Nicolas-Saint-Laurent
+1497|Saint-Robert|Église|
+1498|Ferté-Alais (La)|Église|
+1499|Sceaux|Lycée|Lakanal
+1500|Tulle|Lycée|
+1501|Loir-et-Cher||
+1502|Arras|Chapelle|Saint-Sacrement
+1503|Gouy-sous-Bellone|Église|
+1504|Doisy-le-Verger|Église|
+1505|Crève-Coeur (près de Cambrai)|Église|
+1506|Genève|Église|
+1507|Valenciennes|Église|Notre-Dame-du-Saint-Cordon
+1508|Dieppe||
+1509|Roule (Le)|Abattoirs|
+1510|Paris|Théâtre|Opéra
+1511|Paris|Usine|Entrepôts (place des Marais)
+1512|Vosges||
+1513|Saint-Brieuc||
+1514|Cuers (Var)||
+1515|Marseille|Préfecture|
+1516|Toulon||
+1517|Côtes-du-Nord||
+1518|Saint-Brieuc|Séminaire|Grand séminaire
+1519|Saint-Brieuc|Lycée|Lycée des Cordeliers, aujourd'hui Anatole Le Braz
+1520|Guingamp||
+1521|Autrèche|Château|des Hayes
+1522|Azay-sur-Cher|Château|Beauvais
+1523|Luynes|Prieuré|Saint-Venant
+1524|Fondettes|Château|Bel-Air
+1525|Savigny (Marne)|Église|
+1526|Saint-Patrice|Église|
+1527|Riche (La)|Église|Sainte-Anne
+1528|Ingrandes|Église|
+1529|Villaines|Église|
+1530|Rigny-Ussé|Église|
+1531|Avoine|Église|
+1532|Mazines|Église|
+1533|Saint-Étienne de Chigny|Église|
+1534|Vouvray|Église|
+1535|Cravant|Église|
+1536|Sorigny|Église|
+1537|Monthelan|Église|
+1538|Jouë|Église|
+1539|Sainte-Maure|Église|
+1540|Pouzay|Église|
+1541|Brêches|Église|
+1542|Villenoin-Coulangé|Église|
+1543|Veigné|Église|
+1544|Luynes|Église|
+1545|Tours|Église|Saint-Étienne
+1546|Tours|Séminaire|Petit séminaire
+1547|Tours|Chapelle|Lazaristes
+1548|Beaumont-la-Ronce (cimetière)|Chapelle|Saint-Armel
+1549|Tours|Église|Saint-Julien
+1550|Tours|Église|Lariche
+1552|Tours|Chapelle|des Minimes (ou du Lycée)
+1554|Saint-Pierre des Corps|Église|
+1555|Saint-épain|Église|
+1556|Nouzilly|Église|
+1557|Semblançay|Église|
+1558|Champigny|Église|
+1559|Montlouis|Église|
+1560|Esvres|Église|
+1561|Saint-Cyr|Église|
+1562|Noizay|Église|
+1563|Saint-Laurent-en-Gâtines|Église|
+1564|Fréjus||
+1565|Boulogne-sur-Mer||
+1566|Besançon|Séminaire|
+1567|Montbéliard|Église|
+1568|Fays-Billot|Église|
+1569|Enghien-les-Bains|Église|
+1570|Ardèche||
+1571|Poitiers|Hôtel de ville|Mairie
+1572|Saint-Dié|Cathédrale|
+1573|Mines (Les) (Var)|Château|
+1574|Magnac-Laval (Haute-Vienne)|Château|
+1575|Montsûrs (Somme)|Château|
+1576|Saint-Cloud|Maison|
+1577|Paris|Immeuble de rapport|(rue Saint-Guillaume)
+1578|Paris|Immeuble de rapport|(avenue Malakoff)
+1579|Fontaine-le-Port (Seine-et-Marne)|Usine|Propter
+1580|Saint-Gildas-de-Rhuys||
+1582|Paris|Palais|Champ de Mars
+1583|Nancy|Église|Saint-Joseph
+1584|Laigle (Orne)||
+1585|Pinchinats|Église|
+1586|Puyriland|École primaire|
+1587|Milles (Les)|École primaire|
+1588|Aix-en-Provence|Musée|
+1591|Aurabelle (Basses-Alpes)|Château|
+1592|Foncolombe (Bouches-du-Rhône)|Château|
+1593|Ussat-les-Bains|Thermes|Etablissement thermal
+1594|Orcival|Église|
+1595|Artonne|Église|
+1596|Montferrand|Église|
+1597|Notre-Dame-du-Port|Église|
+1598|Tournoël|Château|
+1599|Vichy|Banque|Agence du Comptoir national d'escompte de Paris
+1600|Clermont-Ferrand|Banque|Agence du Comptoir national d'escompte de Paris
+1601|Mont-Dore (Le)|Hôtel de voyageurs|
+1602|Vensat (Puy-de-Dôme)|Église|
+1603|Vaucluse||
+1604|Avignon|Hôtel de ville|Mairie
+1605|Avignon|Promenade|Rochers des Doms
+1606|Villès (Vaucluse)|Église|
+1607|Avignon|Cathédrale|
+1608|Cunault|Église|
+1609|Saint-Savin (Vienne)||
+1610|Var||
+1611|Brignoles|Séminaire|Petit séminaire
+1612|Saint-Vulbas|Église|
+1613|Sainte-Julie|École primaire|
+1614|Sainte-Julie|Hôtel de ville|Mairie
+1615|Saint-Sorlin|Église|
+1616|Lagnieu|Église|
+1617|Montrevel|Église|
+1618|Meysiat|Église|
+1619|Bourg|Église|
+1620|Bourg|Couvent|Visitation
+1621|Saint-Georges|Hospice|Asile
+1622|Madeleine (La)|Hospice|Asile
+1623|Saint-Joseph|Hospice|Asile
+1624|Chalamont (Ain)|Église|
+1625|Saint-Julien (Haute-Savoie)|Sous-préfecture|
+1626|Fillinges|Église|
+1627|Reignier|Église|
+1628|Saint-Cerges|Église|
+1629|Annemasse|Église|
+1630|Archamps|Église|
+1631|Collonges|Église|
+1632|Menthonex|Église|
+1633|Lyon|Église|Sainte-Blandine
+1634|Brignais|Église|
+1635|Tassin|Église|
+1636|Pélussin|Église|
+1637|Saint-Pierre de Boeuf|Église|
+1638|Saint-Féréol|Église|
+1639|Chabeuil|Église|
+1640|Bas-Rhin||
+1641|Versailleux (Ain)||
+1642|Versailleux|Église|
+1643|Pont-d'Ain|Église|
+1644|Paris|Église|Invalides
+1645|Lyon|Hôtel de ville|Mairie
+1646|Langres|Abattoirs|
+1647|Aurecourt|Presbytère|
+1648|Strasbourg|Cathédrale|
+1649|Bordeaux|Hôpital psychiatrique|Asile d'aliénés
+1650|Bordeaux|Évêché|Palais épiscopal
+1651|Bordeaux|Séminaire|
+1652|Royan|Église|
+1653|Eymet (Dordogne)|Maison|
+1654|Rennes|Séminaire|
+1655|Rennes|Cathédrale|
+1656|Paris|Bibliothèque|Sainte-Geneviève
+1657|Paris|Bibliothèque|Bibliothèque nationale
+1658|Toulouse|Maison|(cours Alsace-Lorraine)
+1659|Toulouse|Maison|Landou (grand-rue Saint-Michel)
+1660|Chambray|Église|
+1662|Toulouse|Maison|Chalet Maybois
+1663|Toulouse|Monument sépulcral|
+1664|Toulouse|Hôtel|Arzac (angle des rues du Musée et Alsace-Lorraine)
+1665|Toulouse|Hôtel|Gresse (rue du Taur)
+1666|Toulouse|Maison d'école|Palaminy
+1667|Toulouse|Maison|Sartou
+1668|Toulouse|Maison|Mascarin
+1669|Toulouse|Maison|Armengaud (rue des prêtres)
+1670|Toulouse|Maison|Lannes (rue de la République)
+1671|Toulouse|Maison|Lannes (allée de Garonne)
+1672|Toulouse|Maison|Rigoni (boulevard Riquet)
+1673|Toulouse|Immeuble|Poumayrac
+1674|Toulouse|Maison|Dupac
+1675|Toulouse|Magasin de commerce|La Paix
+1676|Toulouse|Usine|Entrepôts Desmarais
+1677|Merville|Église|
+1678|Narbonne|Usine|Entrepôts Desmarais
+1679|Toulouse|Immeuble|Fraisse (rue Baronnie)
+1680|Merville|Maison d'école|
+1681|Toulouse|Maison|Amiaud (rue des couteliers)
+1682|Aureins|Église|
+1683|Toulouse|Immeuble|Saint-Laure
+1684|Toulouse|Hôtel|Ganzy
+1685|Toulouse|Café|Bibent
+1686|Toulouse|Immeuble|Haglois (rue La Fayette)
+1687|Toulouse|Immeuble|Grillon (rue La Fayette)
+1688|Rouffiac|Château|Laurens
+1689|Toulouse|Maison|Lambraie (rue Raymond IV)
+1690|Toulouse|Hôtel|Louis Feuga
+1691|Toulouse|Hôtel|Cazaux
+1692|Toulouse|Hôtel|Daguilhon-Pujol
+1693|Toulouse|Hôtel|Gaillard
+1694|Toulouse|Immeuble|Feuga-Dupuy (angle de la rue Alsace-Lorraine et de la poste)
+1695|Toulouse|Hôtel|Bonnet (rue Saint-Étienne)
+1696|Toulouse|Château|
+1697|Toulouse|Hôtel|Haffner
+1698|Toulouse|Hôtel|Labit (rue Bayard)
+1699|Toulouse|Hôtel|Lacroix (rue Bayard)
+1700|Seysses|Château|
+1701|Sédail|Château|
+1702|Saint-Alban|Maison d'école|
+1703|Vignaux|Maison d'école|
+1704|Rouffiac|Presbytère|
+1705|Puységur|Rendez-vous de chasse|Sans
+1706|Castres|Café|Fournier
+1707|Dax|Thermes|Etablissement thermal
+1708|Bordeaux|Hôtel|L. Prom
+1709|Orthez|Magasin de commerce|Nouvelles Galeries
+1710|Orthez|Université|Institut de zoologie
+1711|Orthez|Château|Préville
+1712|Bordeaux|Hôtel de ville|Mairie
+1713|Bordeaux|Groupe scolaire|Godard
+1714|Bordeaux|Marché|Douves
+1715|Bordeaux|Écurie|Ecuries du nettoiement
+1716|Bordeaux|Bibliothèque|
+1717|Bordeaux|Musée|
+1718|Compiègne|Hôtel de ville|Mairie
+1719|Toulouse|Théâtre|Capitole
+1720|Toulouse|Palais de justice|Tribunal
+1722|Toulouse|École professionnelle|Ecole vétérinaire
+1723|Cahors|Palais de justice|Tribunal
+1724|Rocamadour||
+1725|Fontenay-sous-Bois||
+1726|Nîmes|Pont|Pont du Gard
+1727|Narbonne|Église|Saint-Just
+1728|Vienne|Église|Saint-Maurice
+1729|Tournus|Église|Saint-Philibert
+1730|Dijon|Église|Notre-Dame
+1731|Saint-Paul-Trois-Châteaux|Cathédrale|
+1732|Béziers|Église|Saint-Nazaire
+1733|Ourscamp|Abbaye|
+1734|Auch|Cathédrale|
+1735|Gap|Cathédrale|
+1736|Paris|Immeuble de rapport|(rue La Bruyère)
+1737|Cussy en Charolais|Château|
+1738|Anzin||
+1739|Bucquoy (Pas-de-Calais)|Église|
+1740|Herlier|Presbytère|
+1741|Anzin|Église|
+1742|Denain|Usine|Société des forges
+1743|Marsac (Dordogne)||
+1744|Périgueux|Église|Saint-Martin
+1745|Bordeaux|Église|Sainte-Croix
+1746|Bordeaux|Tour|Saint-Michel
+1747|Bordeaux|Cathédrale|Saint-André
+1748|Périgueux|Église|Saint-Charles
+1749|Périgueux|Église|Saint-Georges
+1750|Budos|Église|
+1751|Périgueux|Loge maçonnique|
+1752|Périgueux|Cimetière|
+1753|Périgueux|Collège|Saint-Joseph
+1754|Belvès (Dordogne)|École primaire|
+1755|Sainte-Alvère (Dordogne)|Église|
+1756|Arval|Chapelle funéraire|Commarques
+1757|Périgueux|Chapelle funéraire|Général Dauner
+1758|Brantôme|Hospice|Asile
+1759|Lieu-Dieu (Le)|Château|
+1760|Monsec|Château|
+1761|Pessard.|Château|
+1762|Nogent-le-Bernard||
+1763|Blois|Château|
+1764|Lamotte-Beuvron|Église|
+1765|Trilly|Église|
+1766|Candé|Église|
+1767|Bouré|Église|
+1768|Chapelle-Enchérie (La)|Église|
+1769|Blois|Marché|Halle aux grains
+1770|Blois|Haras|Dépôt d'étalons
+1771|Blois|Hôpital|Hôtel-Dieu
+1772|Chaumont-sur-Loire|Château|
+1773|Blois|Séminaire|Grand séminaire
+1774|Mont-de-Marsan|Lycée|
+1775|Poitiers|Lycée|
+1776|Dieppe|Église|Saint-Jacques
+1777|Havre (Le)|Hôtel|Brindeau
+1778|Touvent (près de Bolbec)|Château|
+1779|Paris|Hôtel|(rue de Chaptal)
+1780|Sens|Archevêché|Palais épiscopal
+1781|Sens|Séminaire|
+1782|Tulle|Cathédrale|
+1783|Paris|Abbaye|Saint-Martin des Champs
+1784|Paris|Église|Saint-Séverin
+1785|Châlons-sur-Marne|Église|Notre-Dame en Vaux
+1786|Saint-Aignan (Loir-et-Cher)||
+1787|Belleville|Église|Saint-Jean-Baptiste
+1788|Cusset|Église|
+1789|Paris|Église|Sainte-Eugénie
+1790|Lille|Église|Notre-Dame de la Treille
+1791|Chartres|Séminaire|
+1792|Mans (Le)|Séminaire|
+1793|Paris|Couvent|Visitation (Rue Denfert-Rochereau)
+1794|Montluçon|Couvent|Dames de Saint-Maur
+1795|Paris|Hôtel|Prince Soltikoff
+1796|Maisons-Laffitte|Hôtel|Prosper Tourneux
+1797|Paris|Immeuble de rapport|(rue Taitbout)
+1798|Belleville||
+1799|Tarbes|Musée|
+1800|Tarbes|Tour|Massey
+1801|Villefranche (Rhône)||
+1802|Evian||
+1803|Chaouat|Église|
+1804|Djerdela||
+1805|Tunis||
+1806|Vaucouleurs (Meuse)||
+1807|Clermont-Ferrand|Hôtel de ville|Mairie
+1808|Clermont-Ferrand|Prison|
+1809|Clermont-Ferrand|Abattoirs|
+1810|Clermont-Ferrand|École normale|
+1811|Clermont-Ferrand|Hôpital|Hôtel-Dieu
+1812|Thiers|Palais de justice|Tribunal
+1813|Ambert|Palais de justice|Tribunal
+1814|Viverols|Église|
+1815|Mont-Dore (Le)|Thermes|Etablissement thermal
+1816|Puy (Le)|Évêché|Palais épiscopal
+1817|Saint-Flour|Caserne|Gendarmerie
+1818|Chaudesaigues|Thermes|Etablissement thermal
+1819|Nantes|Jardin|Jardin des plantes
+1820|Bois de la Musse (Loire-Inférieure)|Château|
+1821|Puy-de-Sèvres (Vendée)|Château|
+1822|Lucinière (Loire-Inférieure)|Château|
+1823|Bégyl (Ille-et-Vilaine)|Château|
+1824|Gascherie (La) (Loire-Inférieure)|Château|
+1825|Kéronic (Morbihan)|Château|
+1826|Kennavel (Finistère)|Château|
+1827|Jaille (Loire-Inférieure)|Château|
+1828|Buron|Château|
+1829|Orsay|Gare|
+1830|Flèche (La)||
+1831|Lyon|Couvent|Chartreux
+1832|Marseille|Abbaye|Saint-Victor-lès-Marseille
+1833|Vincennes|Hospice|Asile
+1834|Vesinet (Le)|Hospice|Asile
+1835|Provenchères|Pont|
+1836|Saint-Dié (canton)|Pont|
+1837|Saint-Dié|Égout|
+1838|Saint-Dié|Collège|
+1839|Roche-sur-Yon (La)||
+1840|Chaize-le-Vicomte (Vendée)|Hospice|Asile
+1841|Thouars (Deux-Sèvres)|École primaire|
+1842|Saint-Maixent|Église abbatiale|Abbatiale
+1843|Niort|Église|Notre-Dame
+1844|Montjout|Hospice|Asile
+1845|Javarzay (Deux-Sèvres)|Église|
+1846|Maillezais (Vendée)|Église|
+1847|Vouvant (Vendée)|Église|
+1848|Martinet|Église|
+1849|Saint-Paul-Mont-Pénit|Église|
+1850|Aiguillon-sur-Vié (L')|Église|
+1851|Saint-Julien-des-Landes|Église|
+1852|Saint-Sulpice-le-Verdon (Vendée)|Église|
+1853|Poiré-sur-Vié|Église|
+1854|Poiroux|Église|
+1855|Boissière de Montaigu (La)|Église|
+1856|Saint-Martin de Fraigneau (Vendée)|Église|
+1857|Echiré|Église|
+1858|Mâcon|Église|Saint-Martin
+1859|Saint-Pompain (Deux-Sèvres)|Église|
+1860|Château-d'Olonne|Presbytère|
+1861|Bourg-sous-la-Roche (Vendée)|Presbytère|
+1862|Herbiers (Les)|Maison|
+1863|Châtaigneraie (La)|Maison|
+1864|Luçon|Maison|
+1865|Saint-Maixent|Maison|
+1866|Saint-Germain-en-Laye|Château|
+1867|Digne|Caserne|Gendarmerie
+1868|Digne|Banque|Banque de France
+1869|Digne|École normale|
+1870|Herbiers (Les)|Chapelle|
+1871|Viviers|Séminaire|Grand séminaire
+1872|Paris|Marché|la Chapelle
+1873|Paris|Marché|Port-Royal
+1874|Paris|Marché|Gros-Caillou
+1875|Paris|Marché|Martyrs
+1876|Paris|Marché|Ave-Maria
+1877|Paris|Chenil|Fourrière
+1878|Paris|Monument|Monument de Le Verrier à l'Observatoire
+1879|Paris|Marché|Beauveau
+1880|Montmorency|Église|Saint-Martin
+1881|Seine-et-Oise||
+1882|Bougival|Église|
+1883|Puteaux|Église|
+1884|Angers|Hôtel|Pincé
+1885|Angers|Musée|Saint-Jean
+1886|Angers|Église|Saint-Serge
+1887|Nantilly|Église|
+1888|Saumur|Église|Saint-Pierre
+1889|Saumur|Château|
+1890|Fontevrault|Abbaye|
+1891|Puy-Notre-Dame (Le)|Église|
+1892|Doué-la-Fontaine (Saône-et-Loire)|Église|
+1893|Autun|Fontaine|Saint-Lazare
+1894|Louhans|Église|
+1895|Anzy-le-Duc|Église|
+1898|Bordeaux|Église|Saint-Seurin
+1899|Bordeaux|Église|Saint-Bruno
+1900|Bordeaux|Église|Sainte-Eulalie
+1901|Bordeaux|Palais|Gallien
+1902|Uzeste|Église|
+1903|Bazas|Église|
+1904|Aurillac|Maison consulaire|
+1905|Aurillac|Hôpital|
+1906|Ermont (Seine-et-Oise)|Église|
+1907|Poligny|Sanatorium|Etablissement médical
+1908|Paris|Hôtel|Mirabaud (avenue de Villiers)
+1909|Paris|Hôtel|Bethisy (avenue Henri-Martin)
+1910|Paris|Hôtel|Beauffort (rue Saint-Dominique)
+1911|Paris|Hôtel|(boulevard Lannes)
+1912|Paris|Maison|(rue Raffet)
+1913|Paris|Maison|(boulevard de Boulogne)
+1914|Paris|Maison|(rue des pyramides)
+1915|Paris|Maison|(rue d'Argout)
+1916|Serrant (Maine-et-Loire)|Château|
+1917|Mousy-le-vieux (Seine-et-Marne)|Château|
+1918|Breteuil (Seine-et-Oise)|Château|
+1919|Saint-Geniez (Aveyron)|Monument|Talabot
+1920|Gercy|Abbaye|
+1921|Ermont (Seine-et-Oise)|Cimetière|
+1922|Paris|Musée|Musée des arts décoratifs
+1923|Condé-sur-Noireau (Calvados)||
+1924|Quintin|Église|
+1925|Hénon|Église|
+1926|Plélo (Côtes-du-Nord)|Église|
+1927|Languidic|Église|
+1928|Plouhinec|Église|
+1929|Carentoir (Morbihan)|Église|
+1930|Crest (Drôme)||
+1931|Figeac|Prison|
+1932|Gourdon|Prison|
+1933|Cahors|Prison|
+1934|Cahors|Préfecture|
+1935|Cahors|Théâtre|
+1936|Cahors|Hôtel de ville|Mairie
+1937|Reims|École professionnelle|Ecole des arts industriels
+1938|Reims|Église|Saint-André
+1939|Reims|Cirque|
+1940|Paris|Université|Sorbonne
+1941|Jarnac|Hôtel|
+1942|Cognac|Banque|Banque de la Société générale
+1943|Charias (Charente)|Château|
+1944|Douriez (Pas-de-Calais)|Église|
+1945|Amiens|Église|Saint-Pierre
+1946|Amiens|Église|Saint-Léger
+1947|Amiens|École normale|
+1948|Eu|Église|
+1949|Dreuil-lès-Amiens|Église|
+1950|Pont-Rémy (Somme)|Église|
+1951|Criel (Seine-Inférieure)|Église|
+1952|Amiens|Lycée|
+1953|Abbeville|Église|Saint-Wulfran
+1954|Saint-Saturnin-les-Avigon||
+1955|Enghien-les-Bains|Thermes|Etablissement thermal
+1956|Paris|École primaire|(rue Ordener)
+1957|Saint-Nicolas-de-Port|Basilique|
+1958|Labastide d'Armagnac (Landes)||
+1959|Saint-Sever|Palais de justice|Tribunal
+1960|Aire-sur-Adour|École professionnelle|
+1961|Stainville (Meuse)||
+1962|Bar-le-Duc||
+1963|Meuse||
+1964|Courcelles (Meuse)||
+1965|Mécrin|Église|
+1966|Bras|Hôtel de ville|Mairie-école
+1967|Islettes (Les)|Groupe scolaire|
+1968|Clermont-en-Argonne|Groupe scolaire|
+1969|Saint-Marcellin (Isère)||
+1970|Dauphiné||
+1971|Milan||
+1972|Saint-Genou|Église|
+1973|Paris|Marché|Temple
+1974|Fontgombault|Église|
+1975|Neuvy-Saint-Sépulcre|Église|
+1976|Levroux|Église|
+1977|Gargilesse|Église|
+1978|Fontgombault|Abbaye|
+1979|Déols|Abbaye|
+1980|Châtillon|Église|
+1981|Maubert|Église|
+1982|Aix (Cher)|Église|
+1983|Pleingueil (Cher)|Église|
+1984|Chauvigny|Église|
+1985|Paris|Marché|Saint-Honoré
+1986|Paris|Marché|Halle aux bœufs (La Villette)
+1987|Paris|Théâtre|Athénée
+1988|Poitiers|Palais de justice|Tribunal
+1989|Tunisie||
+1990|Orléansville|Gare|
+1991|Courbet (Algérie)|Hôtel de ville|Mairie
+1992|Kouba|Monastère|
+1993|Boujaria|Groupe scolaire|
+1994|Rousset (Drôme)||
+1995|Craponne|Collège|
+1996|Roche-Lambert  (La)|Château|
+1997|Bouzols|Château|
+1998|Chaise-Dieu (La)|Église abbatiale|Abbatiale
+1999|Brioude|Église|Saint-Julien
+2000|Puy (Le)|Tour|Pannesac
+2001|Aiguilhe (L')|Église|Saint-Michel
+2002|Montpellier||École des Beaux-Arts
+2003|Bulgarie||
+2004|Sofia|École professionnelle|Ecole de médecine et de pharmacie
+2005|Grenoble|École professionnelle|Ecole de médecine et de pharmacie
+2007|Annecy|Hospice|Asile
+2008|Lure (Haute-Saône)||
+2009|Paris|Théâtre|Vaudeville
+2010|Vanves|Église|Saint-Rémy
+2011|Paris|Église|Saint-Laurent
+2012|Saint-Claude|Monument|Voltaire
+2013|Malakoff|Groupe scolaire|
+2014|Beauregard (près de Villeneuve-Saint-Georges)|Château|
+2015|Vanves|Hôtel de ville|Mairie
+2016|Paris|Usine|(rue Chateaubriand)
+2017|Praslin|Château|
+2018|Souvigny (Allier)|Église|
+2019|Montaret (Allier)|Château|
+2020|Saint-Aignan (Loir-et-Cher)|Château|
+2021|Lapalisse|Château|
+2022|Busset (Allier)|Château|
+2023|Avrilly|Château|
+2024|Meslays (Les)|Château|
+2025|Laugères|Château|
+2026|Saint-Bonnet de Rochefort (Allier)|Château|
+2027|Berryes (Vienne)|Château|
+2028|Pontgibaud (Puy-de-Dôme)|Château|
+2029|Cornillon (Loire)|Château|
+2030|Nozet (Nièvre)|Château|
+2031|Contresol|Château|
+2032|Chazeuil|Château|
+2033|Gouttes (Les)|Château|
+2034|Dreuille|Château|
+2035|Agouges|Château|
+2036|Reray (Le)|Château|
+2037|Plantais (Les)|Château|
+2038|Maltaverne|Château|
+2039|Antry-Issard|Château|
+2040|Praviers|Château|
+2041|Saint-Alyre|Château|
+2042|Louzat (Le)|Château|
+2043|Paray-le-Frésil|Château|
+2044|Souys|Château|
+2045|Guichardeaux (Les)|Château|
+2046|Queusne (La)|Château|
+2047|Salles (Les)|Château|
+2048|Racherie (La) (Allier)|Château|
+2049|Saint-Georges d'Aurac|Château|
+2050|Coubon (Haute-Loire)|Château|
+2051|Champagny (Loire)|Château|
+2052|Martigny-le-Comte|Château|
+2053|Sommery|Château|
+2054|Chassenard|Maison|
+2055|Paray-le-Monial|Maison|
+2056|Moisse|Château|
+2057|Relibert (Creuse)|Château|
+2058|Perassay|Château|
+2059|Puy-Barbeau|Château|
+2060|Boisrenault (Indre)|Château|
+2061|Moulins||Cercle bourbonnais
+2062|Rosières (Haute-Loire)|Église|
+2063|Molinet|Église|
+2064|Saint-Germain de Rives (Saône-et-Loire)|Château|
+2065|Issy-l'Évêque|Château|
+2066|Evaux-les-Bains (Creuse)|Thermes|Etablissement thermal
+2067|Moulins|Banque|Caisse d'épargne
+2068|Grosménil (Seine-Inférieure)|Château|
+2069|Tocqueville (Manche)|Château|
+2070|Logères (Allier)|Château|
+2071|Motteux (Seine-et-Marne)|Château|
+2072|Riom|Maison|
+2073|Flaghac (Haute-Loire)|Maison|
+2074|Pinotou (Lozère)|Maison|
+2075|Retz (Nièvre)|Maison|
+2076|Meillard (Allier)|Maison|
+2077|Busset (Allier)|Maison|
+2078|Romorantin||
+2079|Le Cambout|Église|
+2080|Saint-André-des-Eaux|Église|
+2081|Saint-Éloy (près Belle-Isle-en-Terre)|Église|
+2082|Saint-Donan|Église|
+2083|Broons|Chapelle|
+2084|Val-André (Le)|Chapelle|
+2085|Loudéac|Église|
+2086|Plumaugat|Église|
+2087|Trégrom|Église|
+2088|Kéraoul (près de Paimpol)|Château|
+2089|Val-en-Planguenoual (Le)|Château|
+2090|Uzel|Église|
+2091|Saint-Hervé|Église|
+2092|Quillio (Le)|Église|
+2093|Plaintel|Église|
+2094|Nogent-le-Roi|Église|
+2095|Chartres|Temple protestant|
+2096|Bonneval|École primaire|
+2097|Illiers|École primaire|
+2098|Saint-Léger-des-Aubées|École primaire|
+2099|Ossarville|École primaire|
+2100|Réclainville|École primaire|
+2101|Montainville|École primaire|
+2102|Chartres|Hôpital|Hôtel-Dieu
+2103|Chartres|Hospice|Asile Saint-Brice
+2104|Troyes|Hôtel|Maris
+2105|Longpont (Aisne)|Église|
+2106|Montlhéry|Château|
+2107|Trie-Château|Porte|
+2108|Lisieux|Église|Saint-Jacques
+2109|Honfleur|Église|Sainte-Catherine
+2110|Honfleur|Église|Saint-Léonard
+2111|Toucques|Église|Saint-Pierre
+2112|Saint-Pierre sur Dives|Église|
+2113|Mareil|Église|
+2114|Marly|Église|
+2115|Louveciennes|Église|
+2116|Maisons-sous-Vitry|Église|
+2117|Mantes||
+2118|Enghien|Maison|
+2119|Sèvres|Maison|
+2120|Yzeure (près de Moulins)|École primaire|Ecole de pupilles de la Seine
+2121|Argenteuil|Groupe scolaire|
+2122|Brienne (Aube)||
+2123|Anvers||
+2124|Chicago||
+2125|Paris|Maison|
+2126|Canteloup (Calvados)|Château|
+2127|Courtoin (Yonne)|Château|
+2128|Fontaine-Etoupefour (Calvados)|Château|
+2129|Sucy-en-Brie (Seine-et-Oise)|Château|
+2130|Benais (Indre-et-Loire)|Château|
+2131|Gué-Chapelle (Indre-et-Loire)|Château|
+2132|Billy (Seine-et-Oise)|Château|
+2133|Raray (Oise)|Château|
+2134|Saint-Vrain (Seine-et-Oise)|Château|
+2135|Arcueil-Cachan|Maison de retraite|
+2136|Paris|Orphelinat|(rue Oudinot)
+2137|Paris|Orphelinat|(rue du frère Philippe)
+2138|Paris|Orphelinat|(rue Jean-Cottin)
+2139|Ormesson|Église|
+2140|Saint-Vrain|Église|
+2141|Paris|Église|Saint-Germain et Saint-Protais
+2142|Limoux (Aude)|Marché|Halle
+2143|Paris|École primaire|(rue Monge)
+2144|Paris|Hôtel|Youriewsky (avenue Malakoff)
+2145|Carcassonne|Cathédrale|
+2146|Tarn-et-Garonne||
+2147|Agen|Cathédrale|
+2149|Saint-Antonin (Tarn-et-Garonne)|Hôtel de ville|Mairie
+2150|Saint-Antonin (Tarn-et-Garonne)|Marché|Halle
+2152|Moissac|Église|Saint-Pierre
+2153|Saint-Roch au Pin (Tarn-et-Garonne)|Château|
+2154|Boulogne-sur-Seine|Église|
+2155|Nevers|Palais|Ducs de Nevers
+2156|Nevers|Prison|
+2157|Clamecy|Palais de justice|Tribunal
+2158|Chinon|Palais de justice|Tribunal
+2159|Cosne|Palais de justice|Tribunal
+2160|Charité (La)|Hôpital psychiatrique|Asile d'aliénés
+2161|Saint-Gildard|Couvent|
+2162|Donzy|Église|
+2163|Celle (La)|Église|
+2164|Arbouse|Église|
+2165|Saint-Révérien|Église|
+2166|Chalaux|Église|
+2167|Pignelin|Séminaire|Petit séminaire
+2168|Bletteran (Jura)||
+2169|Lons-le-Saunier||
+2170|Lons-le-Saunier|École primaire|
+2172|Lons-le-Saunier|Banque|Banque de France
+2173|Lons-le-Saunier|Séminaire|Grand séminaire
+2174|Lons-le-Saunier|Hôpital|
+2175|Lons-le-Saunier|Hôtel|
+2176|Russey|Église|
+2177|Pékin|Cathédrale|
+2178|Mongolie||
+2179|Santander||
+2180|Tonneins|Gare|
+2181|Castelsarrasin|Gare|
+2182|Agen|Prison|
+2184|Agen|Monument|Piédestal du poète Jasmin
+2185|Agen|École normale|
+2186|Agen|Musée|
+2187|Côte-d'Or||
+2188|Jugon (Côtes-du-Nord)||
+2189|Bruz (Ille-et-Vilaine)|Église|
+2190|Landivy (Mayenne)|Église|
+2191|Coutances|École normale|
+2192|Cérences|École primaire|
+2193|Montpinchon|Presbytère|
+2194|Coutances|Chapelle|Augustines
+2195|Zicavo|Église|
+2196|Zouza|Église|
+2197|Olmeto|Église|
+2198|Conca|Église|
+2199|Renno|Église|
+2200|Bastelica|Église|
+2201|Cuttoli|Église|
+2202|Corticchiato|Église|
+2203|Propriano|Église|
+2204|Corrano|Église|
+2205|Orbais (Marne)||
+2206|Château-Renault (Indre-et-Loire)|Groupe scolaire|
+2207|Loches|École normale|
+2208|Tours|Archives|Archives départementales d'Indre-et-Loire
+2209|Tours|École primaire|
+2210|Tours|Marché|Halle
+2212|Soustons|Église|
+2213|Estang|Église|
+2214|Maciac|Église|
+2215|Lourdes (grotte)|Basilique|
+2216|Capvern|Hôtel de voyageurs|
+2217|Bagnères-de-Bigorre|Maison|Achard
+2218|Cauterets|Maison|Soubervielle
+2219|Castelnau-Magnoac|Marché|Halle au blé
+2220|Tarbes|École primaire|
+2221|Saint-Sauveur|Thermes|Etablissement thermal
+2222|Barèges|Thermes|Etablissement thermal
+2223|Cauterets|Hôtel de ville|Mairie
+2224|Barèges|Église|
+2225|Ardennes||
+2226|Charleville|Église|
+2227|Torcy-Sedan|Église|
+2228|Charleville|Lycée|
+2229|Balan|Monument sépulcral|
+2230|Bazeilles|Monument sépulcral|
+2231|Saint-Martin-aux-Bois||
+2232|Saint-Riquier de Corbie||
+2233|Beauvais|Palais de justice|Tribunal
+2234|Puyguilhem (Dordogne)|Château|
+2235|Saint-Avit-Sénieur (Dordogne)|Église|
+2236|Castelnau (Lot)|Château|
+2237|Grand-Brassac|Église|
+2238|Breteuil-sur-Oise|Chapelle|
+2239|Cadillac|Château|
+2240|Saint-Avit-Sénieur|Église|
+2241|Paris|Chapelle|(rue Antoinette)
+2242|Cadouin (Dordogne)|Cloître|
+2243|Privas||
+2244|Prades||
+2245|Perpignan|Quai|(rive gauche de la Basse)
+2246|Perpignan|Cimetière|Ouest
+2247|Perpignan|Collège|Saint-Louis de Gonzague
+2248|Perpignan|Couvent|Nouvelle Miséricorde
+2249|Perpignan|Chapelle|Pour l'Institution du Saint-Sacrement
+2250|Pézilla-la-Rivière|Église|
+2251|Alès||
+2252|Orange|Arc monumental|
+2253|Evreux|Palais de justice|Tribunal
+2254|Evreux|Banque|Caisse d'épargne
+2255|Evreux|École primaire|
+2256|Evreux|Cathédrale|
+2257|Cluses||
+2258|Paris|Gare|
+2259|Moutiers|Cathédrale|
+2260|Saint-Jean-de-Maurienne|Cathédrale|
+2261|Montmajour|Abbaye|
+2262|Provence||
+2263|Nîmes|Temple|Temple de Diane
+2264|Aix-en-Provence|Cathédrale|
+2265|Montpellier|Archevêché|Palais épiscopal
+2266|Aix-en-Provence|Église|Carmélites
+2267|Aix-en-Provence|Église|Saint-Sacrement
+2268|Aix-en-Provence|Église|La Madeleine
+2269|Saint-Cannat (Bouches-du-Rhône)|Église|
+2270|Montpellier|Couvent|Carmélites
+2271|Puget-du-Cuers (Le)|Église|
+2272|Brue-Auriac (Var)|Église|
+2273|Seyne (La)|Couvent|
+2274|Forges d'Alais (Les)|Église|
+2275|Générac|Église|
+2276|Manduel|Église|
+2277|Alais|Église|
+2278|Lusan|Église|
+2279|Pougnadoresse|Église|
+2280|Saint-Geniès (Gard)|Église|
+2281|Saint-Gilles|Hôtel de ville|Mairie
+2282|Alais|École professionnelle|Hauts fourneaux
+2283|Manduel|École primaire|
+2284|Fourques|École primaire|
+2285|Domazan|École primaire|
+2286|Vestric|École primaire|
+2287|Poulx (Gard)|École primaire|
+2288|Tamaris|Presbytère|
+2289|Combas|Presbytère|
+2290|Besançon|Couvent|
+2292|Saint-Maximin|Église|
+2293|Nîmes|Monument sépulcral|Tombeau de Mgr Carl
+2294|Arles|Théâtre antique|Amphithéâtre
+2295|Saint-Chamas|Pont|
+2296|Arles|Église|Saint-Trophime
+2297|Aix-en-Provence|Église|Saint-Jean-de-Malte
+2298|Nîmes||Castellum divisorium
+2299|Nîmes|Tour|Magne
+2300|Nîmes|Théâtre antique|Amphithéâtre
+2301|Trouville||
+2302|Héaux-de-Bréhat|Phare|
+2303|Paimpol (port)|Jetée|
+2304|Alfort|École professionnelle|Ecole vétérinaire
+2305|Saint-Martin du Tertre||
+2306|Sens|Musée|
+2307|Test-Milou|Chapelle|
+2308|Sainte-Colombe-lès-Sens|Église|
+2309|Sens (faubourg Saint-Antoine)|Église|
+2310|Avallon|Chapelle|Hôtel-Dieu
+2311|Courtenay|Chapelle|
+2312|Melun|Chapelle|Sainte-Enfance
+2313|Villethierry|Presbytère|
+2314|Chigy|Église|
+2315|Saint-Sérotin|Église|
+2316|Vallery|Église|
+2317|Mailly-la-Ville|Église|
+2318|Brannay|Église|
+2319|Villeneuve-sur-Yonne|Hospice|Asile
+2320|Sens|Groupe scolaire|
+2321|Bussy-le-Repos|Groupe scolaire|
+2322|Chaumot|Groupe scolaire|
+2323|Sièges (Les)|Groupe scolaire|
+2324|Villeneuve-sur-Yonne|Groupe scolaire|
+2325|Compigny|Groupe scolaire|
+2326|Montacher|Groupe scolaire|
+2327|Courtenay|Groupe scolaire|
+2328|Bagneaux|Groupe scolaire|
+2329|Brannay|Groupe scolaire|
+2330|Joigny|Pensionnat|
+2331|Magny|Groupe scolaire|
+2332|Saint-Sérotin|Groupe scolaire|
+2333|Villethierry|Groupe scolaire|
+2334|Villeroy|Groupe scolaire|
+2335|Valprofonde|Groupe scolaire|
+2336|Saint-Martin-sur-Creuse|Groupe scolaire|
+2337|Saint-Valérien|Groupe scolaire|
+2338|Vallery|Groupe scolaire|
+2339|Sens|Marché|
+2340|Joigny|Marché|
+2341|Courtenay (Loiret)|Conduite d'eau|
+2342|Sièges (Yonne)|Conduite d'eau|
+2343|Villeneuve-sur-Yonne|Fontaine|Briare
+2344|Villiers-Louis|Conduite d'eau|
+2345|Villeneuve-sur-Yonne|Église|
+2346|Pourrain|Église|
+2347|Plessis-Saint-Jean|Église|
+2348|Saint-Martin-sur-Creuse|Église|
+2349|Jouy|Église|
+2350|Joigny|Église|Saint-Thibault
+2351|Tonnerre|Église|Notre-Dame
+2352|Tonnerre|Église|
+2353|Ancy-le-Franc|Église|
+2354|Sénan|Église|
+2355|Champignelles|Église|
+2356|Saint-Valérien|Église|
+2357|Séry|Église|
+2358|Voisins|Église|
+2359|Valprofonde|Église|
+2360|Sebonnes|Église|
+2361|Piffonds|Église|
+2362|Villeneuve-sur-Yonne|Hospice|Asile
+2363|Chapelle-sur-Creuse (La)|École primaire|
+2364|Jouy|École primaire|
+2365|Joigny|Séminaire|Petit séminaire
+2366|Tours|Théâtre|
+2367|Embrun||
+2368|Veynes|Église|
+2369|Paris|Hôpital|Bicêtre
+2370|Mans (Le)|Évêché|Palais épiscopal
+2371|Berry||
+2372|Voreppe (Isère)||
+2373|Drôme||
+2374|Rencurel|Église|
+2375|Bressieux|Église|Saint-Pierre
+2376|Vatilieu (Isère)|Église|
+2377|Tourettes (Les) (Drôme)|Église|
+2378|Cras|Église|
+2379|Saint-Sauveur|Église|
+2380|Penol (Isère)|Église|
+2381|Grand-Serre|Église|
+2382|Parnans|Église|
+2383|Saint-Marcellin|Hôpital|
+2384|Vinay|Hospice|Asile
+2385|Drôme|Préfecture|
+2386|Joigny||
+2387|Chenonceaux|Château|
+2388|Langeais|Château|
+2389|Verdun|Hôtel de ville|Mairie
+2390|Amboise|Château|
+2391|Paris|Université|Institut catholique
+2392|Paris|Hôpital|
+2393|Bolbec||
+2394|Rotterdam||
+2395|Pin (Le)|Haras|
+2396|Alençon|École normale|
+2397|Alençon|Hôpital psychiatrique|Asile d'aliénés
+2398|Pin (Le) (haras)|Château|
+2399|Cénac (Gironde)||
+2400|Vittoria (Espagne)||
+2401|Vittoria (Espagne)|Gare|
+2402|Biskra (Timgad)||
+2403|Preixan|Église|
+2404|Peyrens|Église|
+2405|Luc-sur-Orbieu|Église|
+2406|Belcaire|Église|
+2407|Chalabre|Église|
+2408|Lézignan|Hôtel de ville|Mairie-école
+2409|Alzonne|Hôtel de ville|Mairie-école
+2410|Cupservies|Hôtel de ville|Mairie-école
+2411|Roquefère|Hôtel de ville|Mairie-école
+2412|Carcassonne|Palais de justice|Tribunal
+2413|Castelnaudary|Sous-préfecture|
+2414|Floris|Château|
+2415|Trèbes|Château|Saint-Julia
+2416|Villegly|Château|
+2417|Gaujac-Lézignan|Château|
+2418|Rivière|Château|
+2419|Pennautier|Chapelle funéraire|
+2421|Alzonne|Chapelle funéraire|Denelle
+2422|Carcassonne|Chapelle funéraire|Rolland du Roquant
+2423|Puicheric|Chapelle funéraire|Reverdy, Babou, Perrière
+2424|Chalabre|Chapelle funéraire|Moléon
+2425|Escales|Chapelle funéraire|Bordonove
+2426|Caunes|Chapelle funéraire|Sicard
+2427|Marcorignan|Chapelle funéraire|Berthomieu
+2428|Aragon|Maison|Berthomieu
+2429|Alzonne|Maison|Rolland
+2430|Brousse|Maison|Aymard
+2431|Verzeilles|Maison|Bax
+2432|Carcanières|Thermes|Etablissement de bains
+2433|Limoux||Etablissement des Foux
+2434|Carcassonne|Couvent|Petites Soeurs des pauvres
+2435|Carcassonne|Musée|
+2436|Marcille|Église|Notre-Dame
+2437|Limoux|Église|Saint-Martin
+2438|Trèbes|Église|
+2439|Escales|Église|
+2440|Carcassonne|Église|Saint-Vincent
+2441|Brousse|Église|
+2442|Couffoulens|Église|
+2443|Argens|Église|
+2444|Roquetaillade|Église|
+2445|Leuc|Église|
+2446|Villasavary|Église|
+2447|Montolieu|Église|
+2448|Douzens|Église|
+2449|Puicheric|Église|
+2450|Pépieux|Église|
+2451|Villedubert|Église|
+2452|Pexiora|Église|
+2453|Bize|Église|
+2454|Villemoustaussou|Église|
+2455|Bram|Église|
+2456|Puylaurens (Tarn)|Église|
+2457|Belviasne|Château|
+2458|Pennautier|Château|
+2459|Chalabec|Château|
+2460|Montaulieu|Château|
+2461|Salauze|Château|
+2462|Bruniquel|Château|
+2463|Lézignan|Couvent|
+2464|Pezens|Couvent|
+2465|Limoux|Couvent|Sœurs de Saint-Joseph
+2466|Carcassonne|Banque|Etablissements du Crédit de France et du Comptoir d'escompte
+2467|Santenay (Côte-d'Or)||
+2468|Rouen|Église|Saint-Vincent
+2469|Lillebonne|Théâtre antique|Amphithéâtre
+2470|Fécamp|Jubé|Trinité
+2471|Caudebec|Église|
+2472|Beaune||
+2473|Rouen|Église|Saint-Hilaire
+2474|Rouen|Lycée|
+2475|Rouen (rue Tous-Vents)|Chapelle|
+2476|Rouen|Musée|
+2477|Rambervilliers (Vosges)||
+2478|Meurthe-et-Moselle||
+2479|Nantes|Château|Halay (route de Clisson)
+2480|Nantes|Château|Fond-des-Bois
+2481|Nantes|Maison|(rue d'Orléans)
+2482|Nantes|Hôtel|(rue des Arts et cour Henri IV)
+2483|Nantes|Hôtel|(rue Cambronne)
+2484|Nantes|Hôtel|(rue de l'Héronnière)
+2485|Nantes|Palais de justice|Tribunal
+2486|Nantes|Prison|
+2487|Nantes|Église|Saint-Étienne de Montluc
+2488|Fontaine-lès-Dijon|Château|
+2489|Crépy-en-Valois|Église|
+2490|Dijon|Église|Sainte-Chantal
+2491|Sarzec (Chaldée)||
+2492|Mont-de-Marsan||
+2493|Durtal|Château|
+2494|Dijon|Palais de justice|Tribunal, salle des Pas-Perdus
+2495|Dijon|Église|Saint-Bénigne
+2496|Thoisy-la-Berchère (Côte-d'Or)|Château|
+2497|Chenove (près de Dijon)||
+2498|Marseille|Évêché|Palais épiscopal
+2499|Bourges|Château d'eau|
+2500|Bourges (place Bourdaloue)||
+2501|Aubinges|Église|
+2502|Brecy|Église|
+2503|Berry-Bouy|Église|
+2504|Cornusse|Église|
+2505|Ignol|Église|
+2506|Jouet|Église|
+2507|Lugny|Église|
+2508|Marseille-les-Aubigny|Église|
+2509|Regny|Église|
+2510|Raymont|Église|
+2511|Soye|Église|
+2512|Sallabon|Église|
+2513|Signoux|Église|
+2514|Sasselon (Cher)|Église|
+2515|Saint-Caprais|Église|
+2516|Tronçais (Allier)|Église|
+2517|Issoudun (Indre)|Église|
+2518|Issoudun (Indre)|Église|Sacré-Coeur
+2519|Guerche (La)|Église|
+2520|Henrichemont|Église|
+2521|Saint-Célestin (séminaire de Bourges)|Église|
+2522|Tardes|Église|
+2523|Vierzon|Hospice|Asile
+2524|Dun-le-Roi|Hospice|Asile
+2525|Chateauneuf|Hospice|Asile
+2526|Quito (Équateur)|Cathédrale|
+2527|Lucerne (près de) (Suisse)|Séminaire|Bethléem
+2528|Nançay|Église|
+2529|Nohan-en-Gout|Église|
+2530|Issoudun (Indre)|Couvent|Etablissement des missionnaires
+2531|Touchay|École primaire|
+2533|Brosse (La)|Château|
+2534|Brassins|Château|
+2535|Cénevières-sur-Lot|Château|
+2536|Isle-sur-Arnou (L')|Château|
+2537|Nançay|Château|
+2538|Veaugues|Château|
+2539|Orléans|Hôtel|Vauzelas
+2540|Billeson|Château|
+2541|Vichy|Hôtel|
+2542|Cher|Hôpital psychiatrique|Asile d'aliénés
+2543|Bordeaux|Magasin de commerce|Joli bazar de Bordeaux
+2544|Bordeaux|Palais de justice|Tribunal
+2545|Bordeaux|Théâtre|Grand Théâtre
+2546|Reims|Collège|Saint-Joseph
+2547|Reims|Orphelinat|Sainte-Geneviève
+2548|Reims|Groupe scolaire|
+2549|Trigny|Groupe scolaire|
+2550|Bouzy|Groupe scolaire|
+2551|Brimont|Groupe scolaire|
+2552|Gueux|Groupe scolaire|
+2553|Gueux|Église|
+2554|Sainte-Menehould|Église|
+2555|Corbeny|Église|
+2556|Berry-au-Bac|Église|
+2557|Lemé (Aisne)|Église|
+2558|Grandchamp|Église|
+2559|Perthes|Église|
+2560|Saint-Loup (Ardennes)|Église|
+2561|Marzilly|Château|
+2562|Savigny|Château|
+2563|Aubilly|Ferme modèle|
+2564|Pargny|Ferme modèle|
+2565|Bouleuse (Marne)|Ferme modèle|
+2566|Gramat|Église|Saint-Pierre
+2567|Cremps|Église|
+2568|Labathude|Église|
+2569|Labouval|Église|Saint-Sozy et Saint-Martin
+2570|Blazac|Château|
+2571|Féral|Château|
+2572|Cahors|Hôtel|Le Balandre
+2573|Montpezat (Ardèche)||
+2574|Figeac|Palais de justice|Tribunal
+2575|Soissons|Hospice|Asile
+2576|Troyes|Évêché|Palais épiscopal
+2577|Avignon|École normale|
+2578|Avignon|Hôtel|Laborde
+2579|Avignon|Prison|
+2580|Avignon|Palais|Palais des papes
+2581|Montdevergues|Hôpital psychiatrique|Asile d'aliénés
+2582|Avignon|École normale|
+2583|Avignon|École professionnelle|Ecole d'agriculture et d'irrigation
+2584|Avignon|Préfecture|
+2585|Avignon|Enceinte|Remparts
+2586|Avignon|Porte|Saint-Lazare
+2587|Avignon|Pont|Saint-Bénézeth
+2588|Savoillans|Maison d'école|
+2589|Jonquerettes|École primaire|
+2590|Suzette|Maison d'école|
+2591|Monteux|École primaire|
+2592|Saumanes|École primaire|
+2593|Mirabeau|École primaire|
+2594|Saint-Roman-de-Malegarde|Groupe scolaire|
+2595|Entraigues|Salle d'asile|Ecole maternelle
+2596|Vacqueyras|École primaire|
+2597|Saint-Saturnin-les-Avignon|École primaire|
+2598|Richerenches|Groupe scolaire|
+2600|Thor (Le)|École primaire|Goujon
+2601|Entrechaux|Groupe scolaire|
+2602|Vayson|Groupe scolaire|
+2603|Joucas|École primaire|
+2604|Lacoste|Groupe scolaire|
+2605|Valréas|Collège|
+2606|Jonquerettes|École primaire|
+2607|Velleron|Groupe scolaire|
+2608|Bonnieux|École primaire|
+2609|Thor (Le)|École primaire|
+2610|Saint-Trinit|Maison d'école|
+2611|Vacqueyras|École primaire|
+2612|Vénasque|Groupe scolaire|
+2613|Brantes|Maison d'école|
+2614|Roque-sur-Pernes|Maison d'école|
+2615|Pernes|Groupe scolaire|
+2616|Valayants (Les) (hameau, commune de Pernes)|École primaire|
+2617|Puget|École primaire|
+2618|Saint-Christol|Hôtel de ville|Mairie-école
+2619|Lourmarin|Groupe scolaire|
+2620|Saint-Saturnin|École primaire|
+2621|Laroque-Alric|École primaire|
+2622|Vitrolles.|Maison d'école|
+2623|Caumont|École primaire|
+2624|Gigondas.|Groupe scolaire|
+2625|Puyvert|École primaire|
+2626|Travaillans|École primaire|
+2627|Saint-Pierre-de-Vassols|Maison d'école|
+2628|Saint-Léger|Maison d'école|
+2629|Ichaux|Maison d'école|
+2630|Bastidonne.|Maison d'école|
+2631|Roussillon|Groupe scolaire|
+2632|Grillon|Groupe scolaire|
+2633|Plan (Le) (hameau, commune du Thor)|École primaire|
+2634|Bollène|Groupe scolaire|
+2635|Saint-Saturnin d'Apt|Groupe scolaire|
+2636|Malaucène|Groupe scolaire|
+2637|Granbois|Groupe scolaire|
+2638|Cadenet|Groupe scolaire|
+2639|Tour d'Aigues (La)|Groupe scolaire|
+2640|Castellet|Séminaire|Grand séminaire
+2641|Sarrians|Groupe scolaire|
+2642|Valréas|Hôpital|
+2643|Entraigues|Hospice|Asile
+2644|Beaucet|Fontaine|
+2645|Bonnieux|Bains publics|Etablissement de bains
+2646|Saint-Saturnin|Église|
+2647|Velleron|Église|
+2648|Ansonis|Fontaine|
+2649|Saint-Trinit|Église|
+2650|Saint-Saturnin|Hospice|Asile
+2651|Thor (Le)|Cimetière|
+2652|Lacoste|Temple protestant|
+2653|Thor (Le)|Hospice|Asile
+2654|Bonnieux|Marché|Halle
+2655|Bollène|Hôtel de ville|Mairie
+2656|Sarrians|Église|
+2657|Avignon|Banque|Banque de France
+2658|Orange|Monument aux morts|
+2659|Tivoli|Temple|Vesta et Hercule
+2660|Rome (Colisée)|Forum|
+2661|Rome (Capitole)|Temple|Paix et Concorde
+2662|Paris|Église|Sainte-Elisabeth
+2663|Paris|Archives|Archives de la cour des comptes (rue Saint-Eloi)
+2664|Paris|Cimetière|Montmartre
+2665|Paris|Cimetière|Est
+2666|Dourdan|Marché|Halle
+2667|Paris|Archives|Archives de la cour des comptes (rue de Lille)
+2668|Evreux|Théâtre|
+2669|Strasbourg|Temple protestant|
+2670|Paris|Galerie|(rue de Rivoli)
+2672|Paris|Jardin|Jardin d'acclimatation
+2673|Villeneuve (Morbihan)|Chapelle funéraire|
+2674|Paris||(rue des Nations)
+2675|Mesnières-en-Bray|Château|
+2676|Versailles (près de)|Château|
+2677|Saint-Martin-des-Champs|Abbaye|
+2678|Antibes||
+2679|Paris|Prison|Santé
+2692|Beauvais|Évêché|Palais épiscopal
+2693|Paris|Groupe scolaire|(rue d'Alesia)
+2694|Paris|Église|Saint-Germain l'Auxerrois
+2695|Indre-et-Loire||
+2696|Amiens|Évêché|Palais épiscopal
+2697|Bordeaux|Couvent|Assomption
+2698|Auteuil|Couvent|
+2699|Lunéville|Église|Saint-Maur
+2700|Touvent (château)|Chapelle|
+2701|Calvados||
+2702|Oran|Prison|
+2703|Vézelay||
+2704|Sens|Salle synodale|
+2705|Pierrefonds|Château|
+2706|Rully (Saône-et-Loire)||
+2707|Croissy||
+2708|Havre (Le)|Palais de justice|Tribunal
+2709|Calais|Hôtel de ville|Mairie
+2710|Cahmpagne|Église|
+2711|Mas-d'Agenais (Le)|Église|
+2712|Blailly|Église|
+2713|Evre (Oise)|Église|
+2714|Saint-Léonard (Haute-Vienne)|Église|
+2715|Colmar||
+2716|Saint-Just|Église|
+2717|Saint-Paul (Vienne)|Église|
+2718|Feytiat|Église|
+2719|Eyjaux|Église|
+2720|Aureil|Église|
+2721|Saint-Sulpice-Laurière (Haute-Vienne)|Église|
+2722|Lanobre (Cantal)|Église|
+2723|Clermont-Ferrand|Marché|Halle au blé
+2724|Clermont-Ferrand|Marché|
+2725|Aix-en-Provence|Séminaire|
+2726|Montauban|Caserne|
+2727|Agen|Séminaire|Grand séminaire
+2728|Paris|Couvent|Capucins (rue de la Santé)
+2729|Paris|Couvent|RR.P. de Terre-Sainte (rue des Fourneaux)
+2730|Mossoul|Couvent|Dominicains
+2731|Paris|Couvent|(rue Antoinette)
+2732|Melun|Pensionnat|Sainte-Enfance
+2733|Valréas|École primaire|
+2734|Valréas|Salle d'asile|Ecole maternelle
+2735|Nîmes|Chapelle|P. Recollets
+2736|Besançon|Chapelle|Refuge
+2737|Lons-le-Saunier|Lycée|
+2738|Thor (Le)|Salle d'asile|Ecole maternelle
+2739|Albertville|Hôtel de ville|Mairie
+2740|Sarrians|Hôtel de ville|Mairie
+2741|Aix-en-Provence|Monastère|Carmélites
+2742|Budos|Presbytère|
+2743|Rosières (Haute-Loire)|Presbytère|
+2744|Molinet|Presbytère|
+2745|Jouy|Presbytère|
+2746|Villeneuve-sur-Yonne|Porte|
+2747|Villeneuve-sur-Yonne|Donjon|
+2748|Dax|Casino|
+2749|Marseille|Séminaire|
+2750|Troyes|Séminaire|
+2751|Lourmarin|Hôtel de ville|Mairie
+2752|Herbiers (Les)|Chapelle privée|
+2753|Châtaigneraie (La)|Chapelle privée|
+2754|Luçon|Chapelle privée|
+2755|Saint-Maixent|Chapelle privée|
+2756|Limoux (Aude)|Fontaine|
+2757|Paris|Hôpital|Lariboisière
+2758|Paris|Hôpital|Broca
+2759|Saint-Julien (Haute-Savoie)|Palais de justice|Tribunal
+2760|Saint-Julien (Haute-Savoie)|Hôpital|
+2761|Saint-Julien (Haute-Savoie)|Caserne|Gendarmerie
+2762|Saint-Julien (Haute-Savoie)|École primaire|
+2763|Saint-Julien (Haute-Savoie)|Hôtel de ville|Mairie
+2764|Vierzon|Abattoirs|
+2765|Bollène|Théâtre|
+2766|Cauterets|Marché|
+2767|Cauterets|Église|
+2768|Toulouse|Café|Haffner
+2769|Saint-Flour|Prison|
+2770|Vignaux|Clocher|
+2771|Nanterre|Hospice|Asile
+2772|Eymet (Dordogne)|École primaire|
+2773|Eymet (Dordogne)|Hospice|Asile
+2774|Cabrières|Minoterie|
+2775|Chassérades|Minoterie|
+2776|Rouen|Bibliothèque|
+2777|Rouen|Théâtre|
+2778|Aix-en-Provence|Université|Faculté de droit
+2779|Aix-en-Provence|École professionnelle|Ecole des arts et métiers
+2780|Sens|Lycée|
+2781|Saint-Sever|Caserne|Gendarmerie
+2782|Amiens|Séminaire|
+2783|Londres|Pavillon d'exposition|Exposition universelle de Londres de 1862
+2784|Rouffiac|Église|
+2785|Agen|Hospice|Asile
+2786|Agen|Hôpital psychiatrique|Asile d'aliénés
+2787|Agen|Hospice|Asile
+2788|Lillebonne|Clocher|
+2789|Thiers|Prison|
+2790|Ambert|Prison|
+2791|Ambert|Sous-préfecture|
+2792|Bagnères-de-Bigorre|Hôtel de voyageurs|
+2793|||
+2794|Saint-Brieuc|Palais de justice|
+2795|Saint-Quay-Portrieux|Église|
+2796|Ploeuc|Église|
+2797|Saint-Aaron|Église|
+2798|Notre-Dame-de-la-Fontaine|Chapelle|
+2799|Lantic|Église|
+2800|Le Martray|Église|
+2801|Trégueux|Presbytère|
+2802|Yffiniac|Presbytère|
+2803|Saint-Brieuc|Archives|Archives départementales
+2804|Saint-Julien (Côtes-du-Nord)|Groupe scolaire|
+2805|Saint-Brieuc|Hôpital|Hôpital des Capucins
+2806|Saint-Brieuc|Hospice|Hospice des Capucins
+2807|Tremuson|Église|
+2808|Le Faouët|Église|
+2809|Sevignac|Église|
+2810|Molinet|Château|Château des Parisiens

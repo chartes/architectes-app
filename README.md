@@ -11,17 +11,18 @@ replacing the original website [elec.enc.sorbonne.fr/architectes](http://elec.en
 
 The API is read-only (no admin interface) and serves the data of a SQLite database.
 
-## Data and linkage scripts are not in this repository
+## What is in the repository, and what is not
 
-`data/` and `apply_civil_status.py` are deliberately left out: they hold the source tables of the
-directory (`data/tables/`), the manual validations of the linkage to the INSEE and Wikidata
-reference sets (`data/validations/`), and the script that applies the civil-status findings of the
-Archives nationales to those files. They stay on the editor's workstation.
+The source tables are versioned: `data/tables/` holds the directory itself — 868 persons (513
+architects and 355 cited persons) with their biography and bibliography, 2 327 buildings, 2 750
+places and the four link tables — as `|` separated CSV files. A clone is therefore enough to
+build the database with `db-create`.
 
-Several commands described below therefore need them before they can run: `db-create` and
-`db-recreate` read `data/tables/`, `import-validations` reads `data/validations/`, and the test
-suite runs against a database built from them (`db/architectes.local.sqlite`, itself ignored).
-Ask the editorial team for the current copy of these files.
+The ongoing linkage work is not versioned and stays on the editor's workstation:
+`data/validations/`, the manual validations of the attachment to the INSEE and Wikidata reference
+sets, and `apply_civil_status.py`, which applies the civil-status findings of the Archives
+nationales to `data/tables/person.csv`. The section "Manual validations" below describes those
+files; ask the editorial team for the current copy before running `import-validations`.
 
 ## Install
 
@@ -233,7 +234,7 @@ by `import-validations`: civil status lives in the text of each notice, not in a
 
 ```bash
 python apply_civil_status.py              # simulation
-python apply_civil_status.py --apply  # writes data/tables/person.tsv (backup in .bak)
+python apply_civil_status.py --apply  # writes data/tables/person.csv (backup in .bak)
 ```
 
 Every row of the first file is applied; from the second one, only the rows whose `decision` column says

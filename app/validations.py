@@ -25,7 +25,7 @@ The last four are applied only for rows whose "decision" column says yes.
 Three files are not read here, because they bear on the civil status of persons, which lives in
 the text of the notices and not in a column: etat_civil_certain.tsv, etat_civil_validation.tsv and
 carrieres_f19.tsv. The first two are applied by apply_civil_status.py, which writes the dates into
-person.tsv and routes the name corrections through personnes.tsv.
+person.csv and routes the name corrections through personnes.tsv.
 
 Unlike the derived tables, these modify the published tables (person, BuiltBy, PlaceArchitect):
 the import is idempotent, but removing a row does not undo the change (db-recreate then reimport).

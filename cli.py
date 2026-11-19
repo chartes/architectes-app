@@ -24,7 +24,7 @@ def load_tsv_to_db(file_path, model):
         return
 
     table_name = getattr(model, "__tablename__", getattr(model, "name", "inconnue"))
-    click.echo(f"📥 Chargement : {file_path} → {table_name}")
+    click.echo(f"📥 Loading: {file_path} → {table_name}")
 
     with open(file_path, newline='', encoding="utf-8") as f:
         reader = csv.DictReader(f, delimiter="\t")
@@ -94,7 +94,7 @@ def make_cli():
                     continue
 
                 table_name = getattr(model, "__tablename__", getattr(model, "name", "inconnue"))
-                click.echo(f"📥 Chargement : {path} → {table_name}")
+                click.echo(f"📥 Loading: {path} → {table_name}")
 
                 with open(path, newline="", encoding="utf-8") as f:
                     reader = csv.DictReader(f, delimiter="|")
